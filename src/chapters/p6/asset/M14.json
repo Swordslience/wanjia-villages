@@ -1,0 +1,26 @@
+[
+  {
+    "src": "Dirt_Ground_xdhhefr_4K_BaseColor.jpg",
+    "out": "M14_diff.webp",
+    "size": 1536,
+    "q": 84,
+    "bytes": 262230,
+    "sha256": "6f5ff638067264e5b105e11f64c41e6ac171febc5409d004b76d19a256bc030d"
+  },
+  {
+    "src": "Dirt_Ground_xdhhefr_4K_Normal.jpg",
+    "out": "M14_norm.webp",
+    "size": 1024,
+    "q": 83,
+    "bytes": 326362,
+    "sha256": "c49a3b721800b60ac0662deec67b2c72cf0f7d9ccbdf7b4cf89b56f8b76ccb35"
+  },
+  {
+    "src": "Dirt_Ground_xdhhefr_4K_Roughness.jpg",
+    "out": "M14_rough.webp",
+    "size": 1024,
+    "q": 78,
+    "bytes": 59810,
+    "sha256": "492611cd5a1aca1e94b59b736212c19b7967f9cfbef84344185d874aa6bc6a43"
+  }
+]

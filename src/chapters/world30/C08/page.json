@@ -1,0 +1,20 @@
+{
+  "name": "陶斯土坯村",
+  "region": "美国 · 新墨西哥州　·　第 30 站",
+  "lab": "拆看土坯楼",
+  "heading": "下一层的屋顶怎样成为上一层的平台？",
+  "note": "以陶斯村公开外观为依据，节选一段退台建筑。仅开放正面挂有 POTTERY 木牌的陶器店示范间，私宅保持封闭。",
+  "about": "从广场看土色墙、外露梁头、木梯和逐层退后的立面。进店看梁与密铺小木杆，打开拆解查看上面的覆盖层。",
+  "route": "在公共空地左右观察，沿正中木牌进店。露台和上部外观由固定视点展示。",
+  "intro": "从地面到屋顶，入口的位置发生过什么变化？",
+  "compare": "剖开示范间",
+  "models": [
+    "M01"
+  ],
+  "materials": [
+    "bj_flagstone"
+  ],
+  "packs": [],
+  "night": "灯夜",
+  "refs": "<a href=\"https://taospueblo.com/about/\" target=\"_blank\" rel=\"noopener\">陶斯社区 · 建造与手工艺</a>　<a href=\"https://taospueblo.com/visiting-taos-pueblo/\" target=\"_blank\" rel=\"noopener\">陶斯社区 · 参访说明</a>　<a href=\"https://home.nps.gov/articles/000/taos-pueblo-world-heritage-site.htm\" target=\"_blank\" rel=\"noopener\">美国国家公园管理局 · 屋顶入口</a>　<a href=\"https://whc.unesco.org/en/list/492/\" target=\"_blank\" rel=\"noopener\">世界遗产中心 · 陶斯村</a>"
+}

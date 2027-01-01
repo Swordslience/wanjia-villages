@@ -1,0 +1,50 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>万家灯火 · 李家山窑洞</title><style>/*style*/</style></head>
+<body><div id="stage"></div><div id="veil"></div><div id="shade"></div><div id="pins" hidden></div>
+<div id="overlay"><div id="floorTags" hidden></div><div id="floorBadge" class="glass"></div>
+<header><div class="logo"><b>万家<br>灯火</b><div>李家山窑洞<small>山西临县　·　碛口镇</small></div></div>
+<div class="controls"><div id="hours" class="glass"><button id="sun0">晨光</button><button id="sun1">夕照</button><button id="sun2">掌灯</button></div>
+<button id="labels" class="glass">标注</button><button id="study" class="glass">课堂探究</button>
+<button id="helpBtn" title="使用说明" aria-label="使用说明" class="glass icon">?</button>
+<button id="full" class="glass icon" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3H9 M15 3H21V9 M21 15V21H15 M9 21H3V15"/></svg></button>
+<button id="clean" class="glass icon" title="隐藏界面 H" aria-label="隐藏界面"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -2 22 12Q12 26 2 12M4 3L20 21"/><circle cx="12" cy="12" r="3.5"/></svg></button></div></header>
+<aside id="caption"><small id="count"></small><h1 id="title"></h1><p id="hint"></p></aside>
+<footer><nav class="glass" id="views" aria-label="观察位置"></nav><div id="modes"><button id="guide" class="glass">随行导览</button>
+<button class="glass" id="reverse">回身</button><button class="glass" id="walk">步行漫游</button><button class="amber" id="lab">窑院剖解</button></div></footer>
+<div id="walkGuide">左手推杆行走　·　右手拖动画面转头</div>
+<div id="drive">
+ <div id="pad" role="group" aria-label="行走摇杆，上前下后，左右横移或转向">
+ <div id="rimGlow"></div>
+ <svg viewBox="0 0 160 160" fill="none" aria-hidden="true">
+ <circle cx="80" cy="80" r="73" stroke="#f3d8a6" stroke-opacity=".4" stroke-dasharray="1 6.16" stroke-width="4"/>
+ <circle cx="80" cy="80" r="48" stroke="#fff6d7" stroke-opacity=".34"/>
+ <path d="M70 24L80 15 90 24M70 136L80 145 90 136M24 70L15 80 24 90M136 70L145 80 136 90" stroke="#ffedce" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+ </svg><div id="thumb"></div></div>
+ <button id="turnType" title="切换左右横移或左右转向" aria-pressed="false">↔ 左右横移</button>
+</div>
+
+<section hidden id="labPanel">
+<div class="row"><h2>谁家的院子在窑顶上？</h2><button class="close" id="back" aria-label="返回村落">×</button></div>
+<div class="options" id="methods"><button id="vault">剖开一孔窑</button><button id="water">看排水</button><button id="types">辨窑型</button></div>
+<div id="report"><small id="pair"></small><p id="explain"></p></div>
+<div id="builder">
+<div class="options"><button id="whole">完整</button><button id="half">纵剖</button><button id="faceCut">横剖</button></div>
+<label>分开覆土<input type="range" id="spread" min="0" max="100" value="0"><small id="amount">0%</small></label></div>
+<div id="flowTool" hidden><div class="options"><button id="rain">暂停水流</button><button id="source">从头看</button></div>
+<label>水滴位置<input type="range" id="progressBar" min="0" max="1000" value="0"><small id="pct"></small></label></div>
+<div id="typeTool" hidden><div class="options" id="typology"><button id="cliff">靠崖窑</button><button id="pit">地坑院</button><button id="freeform">独立窑</button></div></div>
+<div class="row"><button id="dims">隐藏标注</button><button class="amber" id="resetLab">复位视角</button></div>
+<p class="note" id="labNote"></p>
+</section>
+<section id="lesson" hidden><div class="row"><h2>住在坡上，怎样用好高差？</h2><button class="close" aria-label="关闭">×</button></div>
+<p>先找一户窑院，沿上坡的石巷绕到它的头顶。</p><div id="cards"></div><button class="amber" id="tryLab">沿窑口剖开看看</button></section>
+<section id="help" hidden><div class="row"><h2>走进李家山</h2><button class="close" aria-label="关闭">×</button></div>
+<p>本章取材于山西临县碛口镇李家山村。以层叠的靠崖窑院为主，取村中砖石拱券、明柱厦檐、瓦房和石巷等特征组合成一段可走的坡地。</p>
+<p>从「坡巷」进入步行漫游，直行穿过院门和中间一孔窑的门。回到院内，面向窑口向左走，穿过石碾后面的豁口，右转沿石阶上行。也可选「侧巷」，向前走到平台再向右横移，到下层窑顶。点「回身」原路下行。</p>
+<p>左手摇杆行走，右手拖动转头。点「左右横移」切换单手转向。拖动环看，双击选观察中心，滚轮或双指缩放。导览中可直接拖动画面接管。</p>
+<p>数字 1–9 和 0 切换视点。WASD 或方向键移动，Shift 加速，F 漫游，L 标注，H 隐藏，空格复位，Esc 返回。</p>
+<p>聚落布局、尺寸、屋内陈设、匾额和排水路径为教学推演。只开放主院中窑、上下院坪和相连石巷。对比页的地坑院和独立窑仅说明窑型。</p>
+<p class="note">联网查阅　<a href="https://www.ndrc.gov.cn/xwdt/gdzt/qgxcly/202112/t20211230_1311026.html" target="_blank" rel="noopener">吕梁线路</a>　<a href="https://www.sxllnews.cn/content/2018-12/11/8_22943.html" target="_blank" rel="noopener">李家山村</a>　<a href="https://idc.net.cn/zzweb/caifeng/a_19292.html" target="_blank" rel="noopener">窑院与石沟</a>　<a href="https://zjt.gansu.gov.cn/zjt/c115381/202206/2058875/files/a11b6038561e42f2ba7998d229290158.pdf#page=10" target="_blank" rel="noopener">窑洞分类</a></p>
+<button id="motion">暂停风与炊烟</button></section></div>
+<button class="glass" id="restore" title="显示界面 H" aria-label="显示界面">◫</button>
+<div id="intro"><div><small>万　家　灯　火</small><h2>李家山窑洞</h2><p id="progress">正在铺设石巷…</p></div></div>
+<script>window.addEventListener('error',e=>{document.getElementById('progress').textContent='未能启动，请在支持 WebGL 2 的 Chrome 或 Edge 中打开。 '+e.message})</script><script>/*engine*/</script></body></html>

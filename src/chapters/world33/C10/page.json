@@ -1,0 +1,22 @@
+{
+  "name": "南非祖鲁穹形草屋",
+  "region": "南非 · 夸祖鲁-纳塔尔　·　第 32 站",
+  "lab": "拆看弯架",
+  "heading": "柔韧的枝条如何围出整间屋？",
+  "note": "选取有中柱、低门和火塘的祖鲁穹形草屋。编绳走向和器物分布为示意，未限定门向或家院分区。",
+  "about": "从接近地面的草脚一路看到顶端。进屋时视线自动降低，绕开火塘后再仰看编扎。",
+  "route": "由草地穿过低矮门廊，沿火塘一侧走向铺席，回望入口。",
+  "compare": "剖开穹形屋",
+  "models": [
+    "M01",
+    "M06"
+  ],
+  "materials": [
+    "thatch_roof",
+    "leafy_grass"
+  ],
+  "packs": [],
+  "night": "火夜",
+  "refs": "<a href=\"https://www.education.gov.za/LinkClick.aspx?fileticket=wS7XT-MldLU%3D&amp;forcedownload=true&amp;mid=9621&amp;portalid=0&amp;tabid=2702#page=17\" target=\"_blank\" rel=\"noopener\">南非基础教育部 · 第 17 页，祖鲁穹形草屋</a>　<a href=\"https://sahistory.org.za/sites/default/files/archive-files3/ian_knight_angus_mcbride_the_zulusbookos.org_.pdf#page=6\" target=\"_blank\" rel=\"noopener\">南非历史在线 · 祖鲁住屋</a>",
+  "intro": "柔韧的枝条如何围出整间屋？"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "伊拉克沼泽芦苇客堂",
+  "region": "伊拉克 · 南部沼泽　·　第 37 站",
+  "lab": "拆看客堂",
+  "heading": "一捆芦苇怎样跨过整间客堂？",
+  "note": "客堂用于接待与聚会。漫游为构造推演。实扫对读截自 Hussein Yaseen 的 Mudhif (test model)，CC BY 4.0。",
+  "about": "看水岸的拱形轮廓，再近看横向编束、透光端墙和实扫局部。",
+  "route": "由岸边进门，沿坐席之间走到另一端。",
+  "compare": "看实扫对读",
+  "materials": [],
+  "models": [
+    "reed_clump"
+  ],
+  "packs": [
+    "mudhif"
+  ],
+  "intro": "看水岸的拱形轮廓，再近看横向编束、透光端墙和实扫局部。",
+  "night": "灯夜",
+  "refs": "<a href=\"https://ich.unesco.org/en/Decisions/18.COM/8.b.35\" target=\"_blank\" rel=\"noopener\">非遗委员会 · 伊拉克芦苇客堂</a>　<a href=\"https://craftsofiraq.uvic.ca/iraqi-marshes-reed-house-builders/\" target=\"_blank\" rel=\"noopener\">维多利亚大学 · 伊拉克沼泽营造</a>　<a href=\"https://sketchfab.com/3d-models/mudhif-test-model-6e894da71f144d0db08a781c005745f5\" target=\"_blank\" rel=\"noopener\">实扫来源 · Hussein Yaseen，Mudhif (test model)</a>　<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY 4.0 · 截取、重排贴图、压缩</a>"
+}

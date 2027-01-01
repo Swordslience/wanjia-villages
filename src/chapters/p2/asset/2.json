@@ -1,0 +1,15 @@
+{
+  "id": 2,
+  "name": "ch_02_brick_screen.glb",
+  "sourceBytes": 184101324,
+  "sourceSha256": "bdde2e67f3881f3ede1aa1ffe99f026b79844c94b1e2e37c9d5a0572028dd703",
+  "trianglesBefore": 4999962,
+  "triangles": 36000,
+  "vertices": 23246,
+  "errorLimit": 0.00072,
+  "meshoptError": 0.0004805841308552772,
+  "geometryBytes": 206479,
+  "textureBytes": [],
+  "bytes": 208004,
+  "sha256": "3d3e7b70eea7d12632092cedfcb1b48e647c163dff681ac37321b39e79de50d9"
+}

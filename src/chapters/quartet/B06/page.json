@@ -1,0 +1,23 @@
+{
+  "name": "庞贝私人宅邸",
+  "region": "坎帕尼亚 · 庞贝　·　第 16 站",
+  "lab": "屋盖与水路",
+  "heading": "同一座宅子，为什么有两个水池？",
+  "note": "天井和水池的关系依据庞贝住宅类型。壁画是风格示意，水路只表示方向。",
+  "about": "沿用罗马原章中庭与列柱花园的组合。参照庞贝考古公园的宅邸资料，无特定宅名。壁画和肖像用于讨论装饰位置，未指定人物身份。",
+  "route": "由宅门进中庭，绕开池沿，从正屋开口进入后院。沿柱廊绕花圃走一圈，再看壁画。",
+  "intro": "从天井找雨水的落点，再从柱廊看花园里的水池。",
+  "compare": "走过两个庭院",
+  "models": [],
+  "materials": [
+    "roma",
+    "pompeii",
+    "wares"
+  ],
+  "packs": [
+    "villa",
+    "street"
+  ],
+  "night": "灯夜",
+  "refs": "<a href=\"https://pompeiisites.org/en/pompeii-map/analysis/roman-housing/\" target=\"_blank\" rel=\"noopener\">庞贝考古公园 · 城市住宅</a>　<a href=\"https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=66\" target=\"_blank\" rel=\"noopener\">发掘导览</a>"
+}

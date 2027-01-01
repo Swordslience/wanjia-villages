@@ -1,0 +1,26 @@
+[
+  {
+    "src": "Fresh_Windswept_Snow_ugspafgdy_4K_BaseColor.jpg",
+    "out": "M25_diff.webp",
+    "size": 2048,
+    "q": 86,
+    "bytes": 90532,
+    "sha256": "8dae5ec4a07718612ea7ccc9505a343d90f3c0e80851045dee99ac87c57f92c7"
+  },
+  {
+    "src": "Fresh_Windswept_Snow_ugspafgdy_4K_Normal.jpg",
+    "out": "M25_norm.webp",
+    "size": 1536,
+    "q": 85,
+    "bytes": 814038,
+    "sha256": "f742c2f5ea405eab57a71f4b76321fe788d020a98d184e10c9ee74fbc841ed8c"
+  },
+  {
+    "src": "Fresh_Windswept_Snow_ugspafgdy_4K_Roughness.jpg",
+    "out": "M25_rough.webp",
+    "size": 1024,
+    "q": 78,
+    "bytes": 10928,
+    "sha256": "2628a32c0f4d3d5858f7f10aa41fbdabc0602e243da72a8ad2a165912f49735e"
+  }
+]

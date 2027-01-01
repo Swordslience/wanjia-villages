@@ -1,0 +1,25 @@
+{
+  "name": "开平碉楼",
+  "region": "自力村 · 铭石楼　·　第 23 站",
+  "lab": "拆看碉楼",
+  "heading": "一家人的生活怎样沿楼梯展开？",
+  "note": "近现代拓展。以 1925 年铭石楼为原型，五层楼身，上接第六层平台。楼梯、尺寸与陈设为教学推演。",
+  "about": "先在村巷里比一比瓦屋与居楼的高度。进楼后沿楼梯到五层柱廊，再上屋顶平台看六角亭。",
+  "route": "每层向内走左梯，到半层右转，沿右梯折回。再往上一层时走回左侧。也可以选上层视点再按步行。",
+  "intro": "沿着同一条楼梯，日常生活、祭祖和眺望各在哪一层？",
+  "compare": "剖开看楼梯",
+  "models": [
+    "M01",
+    "M06",
+    "3",
+    "4"
+  ],
+  "materials": [
+    "bj_flagstone",
+    "bj_grey_tile",
+    "bj_city_brick"
+  ],
+  "packs": [],
+  "night": "灯夜",
+  "refs": "<a href=\"https://whc.unesco.org/en/list/1112/\" target=\"_blank\" rel=\"noopener\">世界遗产中心 · 开平</a>　<a href=\"https://www.kaiping.gov.cn/kpszfw/zwgk/zdlyxxgkzl/lyscjgzfxx/lyml/content/post_3400402.html\" target=\"_blank\" rel=\"noopener\">开平市政府 · 铭石楼</a>　<a href=\"https://www.prdculture.org.cn/prdculture/sjwhycn/202312/f6cddd8c654c4708be1a2ce1ede25297.shtml\" target=\"_blank\" rel=\"noopener\">粤港澳文化资讯网 · 各层用途</a>　<a href=\"https://www.chiculture.org.hk/index.php/sc/china-five-thousand-years/3859\" target=\"_blank\" rel=\"noopener\">中国文化研究院 · 柱廊与室内</a>"
+}

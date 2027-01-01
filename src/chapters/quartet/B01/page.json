@@ -1,0 +1,24 @@
+{
+  "name": "半坡半地穴住宅",
+  "region": "渭河流域　·　第 14 站",
+  "lab": "住宅剖解",
+  "heading": "跨过门道，地面低了多少？",
+  "note": "尺寸沿用《半坡·文明的黎明》的示范屋。屋盖与陈设含推演。",
+  "about": "以半坡圆形半地穴住宅为例。门道、室内地坪与柱洞可帮助理解房址。地面以上的构架与覆盖方式依据原工程复原。",
+  "route": "顺着门前四级台阶走下去。经过低檐时会自动俯身，可绕火塘到后侧回望门道。",
+  "intro": "先在屋里找火塘，再看门外地面和屋内地面的相对位置。",
+  "compare": "量一量地面高差",
+  "models": [
+    "hero_cutaway_base",
+    "hero_cutaway_shell",
+    "M01"
+  ],
+  "materials": [
+    "thatch_roof",
+    "loess_strata",
+    "pottery_yangshao"
+  ],
+  "packs": [],
+  "night": "炉火",
+  "refs": "<a href=\"https://www.sqgbpx.cn/mobile/news-detail.html?id=71436765255172096\" target=\"_blank\" rel=\"noopener\">半坡人的巧妙建筑</a>　<a href=\"https://www.xakpw.com/single/26886\" target=\"_blank\" rel=\"noopener\">西安科普网</a>"
+}

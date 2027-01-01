@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><title>万家灯火 · 北京三进四合院</title><style>/*style*/</style></head>
+<body>
+<div id="stage"></div><div id="vignette"></div><div id="pins"></div>
+<div id="overlay">
+<header><div class="logo"><span>万家<br>灯火</span><div><b>北京四合院</b><small>清代 · 三进宅院</small></div></div>
+<div class="actions"><button id="mapBtn">平面图</button><button id="labels">标注</button><button id="clock">午后</button><button id="about">说明</button><button id="wide" title="全屏" aria-label="全屏">⛶</button><button id="clean" aria-label="隐去界面，按 H 恢复" title="隐去界面 (H)">◩</button></div></header>
+<aside id="info"><div id="index"></div><h1 id="topic"></h1><p id="story"></p></aside>
+<div id="load"></div>
+<footer><nav id="tours"></nav><div class="act"><button id="walk">步行漫游</button><button class="accent" id="openLab">木构拆解</button></div></footer>
+<div id="walkGuide">左手推杆行走　·　右手拖动画面转头</div>
+<div id="drive">
+ <div id="pad" role="group" aria-label="行走摇杆，上前下后，左右横移或转向">
+ <div id="rimGlow"></div>
+ <svg viewBox="0 0 160 160" fill="none" aria-hidden="true">
+ <circle cx="80" cy="80" r="73" stroke="#f3d8a6" stroke-opacity=".4" stroke-dasharray="1 6.16" stroke-width="4"/>
+ <circle cx="80" cy="80" r="48" stroke="#fff6d7" stroke-opacity=".34"/>
+ <path d="M70 24L80 15 90 24M70 136L80 145 90 136M24 70L15 80 24 90M136 70L145 80 136 90" stroke="#ffedce" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+ </svg><div id="thumb"></div></div>
+ <button id="turnType" title="切换左右横移或左右转向" aria-pressed="false">↔ 左右横移</button>
+</div>
+<section id="labPanel"><span>正房 / 构件研究</span><h2 id="labHead"></h2><p id="labIntro"></p><div id="partList"></div>
+<div class="row"><small>合拢</small><input id="lift" type="range" min="0" max="100" aria-label="拆解距离"><small>展开</small></div>
+<div class="row"><button id="walls"></button><button class="accent" id="return">返回院落</button></div></section>
+<section id="mapPanel" hidden><div class="row"><h2 id="planTitle">宅院平面</h2><button class="dismiss">关闭</button></div><div id="map"></div><div id="sectionView" hidden></div><div class="row"><small id="mapTip">上北下南 · 点选建筑前往</small><button id="switchPlan">看纵剖</button></div></section>
+<section id="help" hidden><div class="row"><h2>走进三进院</h2><button class="dismiss">关闭</button></div>
+<p>从东南角宅门进来，在影壁前向西转。过垂花门，沿中路到正房。到后院时，须从正房两侧绕行。试着找出哪几道门改变了访客的视线。</p>
+<p>步行漫游时，拖动左下角摇杆，轻推慢走，推满快走，放手停步。另一根手指可以同时拖动画面转头。点摇杆下方切换到「左右转向」，就能用单手走弯路。鼠标同样可用。</p><p>拖动环看，滚轮缩放，右键平移。数字 1 至 8 选景，双击场景重新取景。按 M 看平面，L 开关标注，H 隐藏界面，空格恢复当前视角。</p>
+<p>本场景是清代北京三进院的类型复原。比例、堂名、匾额、陈设与植物为教学设计，未对应某一实存宅院。木构是受力示意，省略部分节点和屋面构造。主厅可进入，厢房与后罩房以外观为主。</p>
+<p class="refs">格局依据　<a target="_blank" href="https://ghzrzyw.beijing.gov.cn/biaozhunguanli/bz/cxgh/202002/P020200220595400009126.pdf#page=78">北京四合院建筑要素图</a> · <a target="_blank" href="https://zjw.beijing.gov.cn/bjjs/xxgk/zcwj2024/gfxwj40/xxyx/436464671/2024060611455397127.pdf#page=24">北京市住建委资料</a><br>材质沿用双城纪本地素材库。Three.js / meshoptimizer · MIT</p>
+<p>四件陈设来自本地 GLB 母版，网页按位置载入精细模型。福字单独嵌在砖雕影壁中央。</p><div id="status"></div></section>
+</div><button id="restore" aria-label="恢复界面">◫</button>
+<div id="boot"><h2>万家灯火</h2><p id="startup">正在搭建北京三进四合院</p></div>
+<script>window.addEventListener("error",e=>{if(e.message)document.getElementById("startup").textContent="无法启动，请使用支持 WebGL 2 的桌面浏览器。"+e.message})</script><script>/*engine*/</script>
+</body></html>

@@ -1,0 +1,21 @@
+{
+  "name": "道孚藏族民居",
+  "region": "四川 · 鲜水镇　·　第 22 站",
+  "lab": "拆看崩科",
+  "heading": "厚墙里面为什么还有一层木构？",
+  "note": "选鲜水镇一带的两层崩科民居。木构节点为放大示意，彩绘与陈设参照近现代居室风格。",
+  "about": "从白墙、红壁和花窗看向室内，留意劈开的圆木如何横叠，外壁与内壁哪面是平的。",
+  "route": "进门直行，从左侧楼梯上行，在半层向右折返。楼上可走到起居间、卧处和前方的露台。",
+  "intro": "找出屋顶的土、墙内的木和梁上的彩画。它们承担的任务一样吗？",
+  "compare": "纵剖看两层",
+  "models": [
+    "M01",
+    "M06"
+  ],
+  "materials": [
+    "forest_floor"
+  ],
+  "packs": [],
+  "night": "灯夜",
+  "refs": "<a href=\"https://www.gzdf.gov.cn/daofu/c102754/201109/144a9034f04e4f1d9cdf873fbf9de7cf.shtml\" target=\"_blank\" rel=\"noopener\">道孚县政府 · 鲜水镇民居</a>　<a href=\"https://www.gzdf.gov.cn/daofu/c102750/202009/ce29c5ebf41b4d5fad7180c558f3eb35.shtml\" target=\"_blank\" rel=\"noopener\">道孚县政府 · 民居装饰</a>　<a href=\"https://www.ganzitv.com/cms/a/8145169/content\" target=\"_blank\" rel=\"noopener\">甘孜电视台 · 走进崩科</a>"
+}

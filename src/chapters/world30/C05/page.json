@@ -1,0 +1,24 @@
+{
+  "name": "巴布亚新几内亚A形茅屋",
+  "region": "塞皮克河流域　·　第 27 站",
+  "lab": "拆看斜架",
+  "heading": "没有竖直的侧墙，屋子怎样立起来？",
+  "note": "取塞皮克流域山脊上的敞口小屋。前倾轮廓和西谷椰子叶覆盖有文献依据，地坪、节点和陈设为教学推演。",
+  "about": "站在前方看两坡合成的三角形，再到侧面看屋脊向前探出多远。进入屋内可沿木架找到坡脚。",
+  "route": "从坡地走进敞开的前端，经过铺席、火旁和后部储物架，再回望林间。",
+  "intro": "三角形的前端，为什么上面比下面伸得远？",
+  "compare": "剖开看净高",
+  "models": [
+    "M01",
+    "M06"
+  ],
+  "materials": [
+    "bj_flagstone",
+    "thatch_roof",
+    "leafy_grass",
+    "forest_floor"
+  ],
+  "packs": [],
+  "night": "灯夜",
+  "refs": "<a href=\"https://qldarch.net/ws/media/download/5315#page=31\" target=\"_blank\" rel=\"noopener\">《太平洋传统建筑》· 塞皮克住屋，第 31 页</a>"
+}

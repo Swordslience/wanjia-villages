@@ -1,0 +1,20 @@
+{
+  "name": "亚兹德风塔住宅",
+  "region": "伊朗 · 亚兹德　·　第 33 站",
+  "lab": "风塔实验",
+  "heading": "风怎样从塔顶走到夏厅？",
+  "note": "取四面开口的住宅风塔。气流按两种相反来风示意，仅表示可能的路径。未模拟风速、压差或降温量。",
+  "about": "从院中水池旁进入夏厅，沿厅后仰望塔井。切换来风，看两条风道交换进、排气角色。",
+  "route": "从院北沿水池西侧进入夏厅，靠近风道后回望庭院。",
+  "compare": "剖看夏厅",
+  "models": [
+    "M01"
+  ],
+  "materials": [
+    "bj_flagstone"
+  ],
+  "packs": [],
+  "night": "灯夜",
+  "refs": "<a href=\"https://whc.unesco.org/en/list/1544/\" target=\"_blank\" rel=\"noopener\">亚兹德历史城区 · 世界遗产中心</a>　<a href=\"https://www.mdpi.com/2071-1050/14/17/11088\" target=\"_blank\" rel=\"noopener\">风塔隔墙与迎背风口</a>　<a href=\"https://www.sciencedirect.com/science/article/pii/S2210670722004127\" target=\"_blank\" rel=\"noopener\">亚兹德住宅夏厅与风塔的气流研究</a>　<a href=\"https://www.sciencedirect.com/science/article/pii/S0378778818300495\" target=\"_blank\" rel=\"noopener\">不同来风角度与庭院通风</a>",
+  "intro": "风怎样从塔顶走到夏厅？"
+}

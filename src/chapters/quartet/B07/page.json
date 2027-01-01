@@ -1,0 +1,22 @@
+{
+  "name": "奥斯蒂亚公寓",
+  "region": "古罗马 · 港城　·　第 17 站",
+  "lab": "公寓纵剖",
+  "heading": "同一个街面，住户怎样上楼？",
+  "note": "参照狄安娜公寓的临街商铺和楼梯。上部三层、房间分配与店内摆设均为推演。",
+  "about": "这是奥斯蒂亚公寓的类型示意。教材提及的三世纪反映当时的居住现象，不能据此确定多层公寓的起源。参照奥斯蒂亚狄安娜公寓等实例，模型采用一层商铺及上方三层住宅。招租铭文 CIL IV 138 来自庞贝，不能直接证明此楼的租约。",
+  "route": "面向街道中央的楼梯入口。靠左向里上第一跑，在后平台向右折返。每层前平台可向两侧进入居室，或再次走左侧楼梯向上。",
+  "intro": "先认出街边店铺与独立楼梯，再看庞贝的招租文字能帮助提出哪些问题。",
+  "compare": "读招租铭文看空间",
+  "models": [],
+  "materials": [
+    "roma",
+    "wares"
+  ],
+  "packs": [
+    "insula",
+    "street"
+  ],
+  "night": "灯夜",
+  "refs": "<a href=\"https://ostiaantica.cultura.gov.it/en/educational-panels-and-maps/the-central-area-and-the-official-complexes/casa-di-diana/\" target=\"_blank\" rel=\"noopener\">奥斯蒂亚考古公园</a>　<a href=\"https://www.ostia-antica.org/regio1/3/3-3.htm\" target=\"_blank\" rel=\"noopener\">狄安娜公寓平面</a>　<a href=\"https://droitromain.univ-grenoble-alpes.fr/Negotia/Domus_locandae_CIL.htm\" target=\"_blank\" rel=\"noopener\">庞贝招租铭文</a>"
+}

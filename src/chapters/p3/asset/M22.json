@@ -1,0 +1,36 @@
+{
+  "id": "M22",
+  "triangles": 20359,
+  "images": [
+    {
+      "name": "base",
+      "side": 2048,
+      "bytes": 954056
+    },
+    {
+      "name": "normal",
+      "side": 1024,
+      "bytes": 261802
+    },
+    {
+      "name": "orm",
+      "side": 512,
+      "bytes": 22306
+    }
+  ],
+  "variants": [
+    {
+      "name": "plFhY_LOD0_TIER1_000",
+      "dimensions": [
+        3.28,
+        1.4105,
+        1.6257
+      ],
+      "triangles": 20359,
+      "splitEdges": 1705,
+      "vertexNormals": true
+    }
+  ],
+  "bytes": 1406424,
+  "sha256": "3b42f2991b9a0459822dccbe7e36e34922556e07c0eda9eafe34202132848cee"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "卡帕多西亚岩窟住宅",
+  "region": "土耳其 · 恰武辛传统民居　·　第 28 站",
+  "lab": "剖开岩体",
+  "heading": "哪些房间是从山里凿出来的？",
+  "note": "以恰武辛的岩凿与石砌混合民居为参照。三间岩室、院边居室、门窗和炉位按教学需要组合。",
+  "about": "这里展示延续至近现代的传统民居，不能把整座院宅都断为古代。从院子看岩壁开口与石块砌缝，再进入凿出的备食间和储藏室。在院边起居室比较窗洞和屋顶。",
+  "route": "由院子入岩室，左看地炉，右看储藏。回院后转进右侧的砌石房间。",
+  "intro": "把岩石拿掉，剩下的空间会是什么形状？",
+  "compare": "切过三间岩室",
+  "models": [
+    "M01"
+  ],
+  "materials": [
+    "bj_flagstone"
+  ],
+  "packs": [],
+  "night": "灯夜",
+  "refs": "<a href=\"https://www.unesco.org.tr/Content_Files/Content/Yayinlar/wht_2016.pdf#page=77\" target=\"_blank\" rel=\"noopener\">土耳其联合国教科文组织全国委员会 · 恰武辛传统住宅</a>　<a href=\"https://whc.unesco.org/en/list/357/\" target=\"_blank\" rel=\"noopener\">格雷梅与卡帕多西亚岩址</a>"
+}

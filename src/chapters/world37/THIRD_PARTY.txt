@@ -1,0 +1,62 @@
+Three.js r170 and addons / meshoptimizer decoder
+The MIT License
+
+Copyright © 2010-2024 three.js authors
+Copyright (C) 2016-2022, by Arseny Kapoulkine (meshoptimizer)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+MIT License
+
+Copyright (c) 2016-2025 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Adapted Quixel Megascans assets (Fab Standard License).
+M14 Dirt Ground https://www.fab.com/listings/35fa8381-06e6-4ba2-b50b-27fc591e08e3
+https://www.fab.com/eula
+The MIT terms above apply to software only. Compressed geometry and surface maps are part of this educational scene. Do not redistribute the individual assets.
+M01 Grass Clumps https://www.fab.com/listings/d22b2fc3-9389-4d39-894c-5369a7e49ddf
+M06 Common Fern https://www.fab.com/listings/082e031b-c83b-47d6-b099-fcacc7792878
+These notices cover four lessons. Each uses the subset in its asset manifest.
+Compressed local collection: Banpo timber, daub, pottery and thatch, Wanjia dark wood, rock and bark, Chinese paving and ceramic material maps.
+Terrain maps from Poly Haven, CC0 https://polyhaven.com/license
+https://polyhaven.com/a/leafy_grass
+The four reconstructed buildings, their interactive sections and the teaching scenes were created for this project. See README.md for architectural sources.
+D04. Local Hemudu reed_clump vegetation, adapted from the shared project library.
+Mudhif (test model) by Hussein Yaseen
+https://sketchfab.com/3d-models/mudhif-test-model-6e894da71f144d0db08a781c005745f5
+Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/
+The attribution follows the project catalogue and matching model record. Two cropped fragments of a local RealityCapture OBJ, reoriented and scaled for comparison. UV islands repacked, diffuse recompressed to WebP, vertices quantized and compressed, oversized boundary triangles masked at display. No endorsement implied.

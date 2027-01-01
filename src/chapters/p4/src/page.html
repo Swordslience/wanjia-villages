@@ -1,0 +1,49 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>万家灯火 · 福建土楼</title><style>/*style*/</style></head>
+<body><div id="stage"></div><div id="veil"></div><div id="shade"></div><div id="pins" hidden></div>
+<div id="overlay"><div id="floorTags" hidden></div><div id="floorBadge" class="glass"></div>
+<header><div class="logo"><b>万家<br>灯火</b><div>福建土楼<small>永定高北村　·　承启楼</small></div></div>
+<div class="controls"><div id="hours" class="glass"><button id="sun0">晨光</button><button id="sun1">夕照</button><button id="sun2">掌灯</button></div>
+<button id="labels" class="glass">标注</button><button id="study" class="glass">课堂探究</button>
+<button id="helpBtn" title="使用说明" aria-label="使用说明" class="glass icon">?</button>
+<button id="full" class="glass icon" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3H9 M15 3H21V9 M21 15V21H15 M9 21H3V15"/></svg></button>
+<button id="clean" class="glass icon" title="隐藏界面 H" aria-label="隐藏界面"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -2 22 12Q12 26 2 12M4 3L20 21"/><circle cx="12" cy="12" r="3.5"/></svg></button></div></header>
+<aside id="caption"><small id="count"></small><h1 id="title"></h1><p id="hint"></p></aside>
+<footer><nav class="glass" id="views" aria-label="观察位置"></nav><div id="modes"><button id="guide" class="glass">随行导览</button>
+<button class="glass" id="reverse">回身</button><button class="glass" id="walk">步行漫游</button><button class="amber" id="lab">土楼剖解</button></div></footer>
+<div id="walkGuide">左手推杆行走　·　右手拖动画面转头</div>
+<div id="drive">
+ <div id="pad" role="group" aria-label="行走摇杆，上前下后，左右横移或转向">
+ <div id="rimGlow"></div>
+ <svg viewBox="0 0 160 160" fill="none" aria-hidden="true">
+ <circle cx="80" cy="80" r="73" stroke="#f3d8a6" stroke-opacity=".4" stroke-dasharray="1 6.16" stroke-width="4"/>
+ <circle cx="80" cy="80" r="48" stroke="#fff6d7" stroke-opacity=".34"/>
+ <path d="M70 24L80 15 90 24M70 136L80 145 90 136M24 70L15 80 24 90M136 70L145 80 136 90" stroke="#ffedce" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+ </svg><div id="thumb"></div></div>
+ <button id="turnType" title="切换左右横移或左右转向" aria-pressed="false">↔ 左右横移</button>
+</div>
+
+<section hidden id="labPanel">
+<div class="row"><h2>从一座楼到一户人家</h2><button class="close" id="back" aria-label="返回土楼">×</button></div>
+<div class="options" id="landButtons"><button id="quarter">切去一角</button><button id="half">对剖</button><button id="family">一户与梯</button><button id="plan">底层</button></div>
+<div id="planKey" hidden><span>门</span> 出入口　<span>井</span> 取水　<span>梯</span> 上楼　<span>堂</span> 祖堂</div><p id="hypothesis"></p>
+<div class="numbers"><small id="pair"></small><div class="row"><span id="nearText"></span><b id="nearValue"></b><i></i><span id="farText"></span><b id="farValue"></b></div></div>
+<div class="options" id="cuts"><button id="all">合顶</button><button id="liftRoof">抬瓦</button><button id="noRoof">去顶</button></div>
+<label><span id="actionName">抬升内圈</span><input id="soil" type="range" min="0" max="100" value="0"><small id="soilRead"></small></label>
+<label>楼层分离<input id="lift" type="range" min="0" max="100" value="0"><small id="liftRead"></small></label>
+<p class="note">拖动旋转，滚轮或双指缩放。底层图中的字标可直接到访。读数按合拢状态标示。一户的陈设和使用范围为教学推演。</p>
+<div class="row"><button id="resetLab">复位</button><button class="amber" id="exitLab">返回土楼</button></div></section>
+<section id="lesson" hidden><div class="row"><h2>共住一楼，怎样分家？</h2><button class="close" aria-label="关闭">×</button></div>
+<p>先从门外数楼层，再进院寻找一家人会用到的地方。</p>
+<div id="cards"></div><button class="amber" id="tryLab">拆看一户与公梯</button></section>
+<section id="help" hidden><div class="row"><h2>走进承启楼</h2><button class="close" aria-label="关闭">×</button></div>
+<p>随行导览约 55 秒，拖动画面即可接管。拖动环看，滚轮或双指缩放，右键或双指平移。双击建筑改变观察中心。</p>
+<p>点「南门」后进入步行漫游，直走穿过三圈到祖堂。点「木梯」后向前上楼，到平台向左横移，点「回身」，沿过道回到走廊。返回时反向操作。每层都可绕廊一周。楼梯旁开着门的是示意住屋。</p>
+<p>左下摇杆行走，另一指拖动画面转头。点「左右横移」切为单手转向。点「回身」转过半圈。数字 1–9 和 0 切换十个视点。WASD 或方向键移动，Shift 快走，F 漫游，L 标注，H 隐藏界面，空格复位，Esc 返回。</p>
+<p>《福建土楼》申遗档案按每层 72 开间记述，包括厅和梯。地方材料另记 67 间，不能把开间数直接当成户数。外径和墙厚据档案，内圈半径按平面比例估定。梯段、门窗、家具、周边村田均为教学复原。中门“神州第一樓”和祖堂“世德書香”参照申遗时的照片摹写，均从右读。邻楼只供外观观察。</p>
+<p class="note">资料需联网　<a href="https://whc.unesco.org/uploads/nominations/1113.pdf#page=51" target="_blank" rel="noopener">申遗档案正文</a>　<a href="https://whc.unesco.org/uploads/nominations/1113.pdf#page=163" target="_blank" rel="noopener">图 39–41</a>　<a href="https://whc.unesco.org/uploads/nominations/1113.pdf#page=230" target="_blank" rel="noopener">中门与祖堂照片</a>　<a href="https://www.yongding.gov.cn/yxyd/ydtl/200804/t20080420_1145764.htm" target="_blank" rel="noopener">永定区政府</a></p>
+<button id="motion">暂停风与炊烟</button></section></div>
+<button class="glass" id="restore" title="显示界面 H" aria-label="显示界面">◫</button>
+<div id="intro"><div><small>万　家　灯　火</small><h2>福建土楼 · 承启楼</h2><p id="progress">正在搭建四层走马廊…</p></div></div>
+<script>window.addEventListener('error',e=>{document.getElementById('progress').textContent='未能启动，请在支持 WebGL 2 的 Chrome 或 Edge 中打开。 '+e.message})</script>
+<script>/*engine*/</script></body></html>
+

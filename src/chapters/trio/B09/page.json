@@ -1,0 +1,21 @@
+{
+  "name": "亚马孙环形公共居所",
+  "region": "雅诺玛米　·　第 12 站",
+  "lab": "环居剖解",
+  "heading": "共同的屋顶下，家在哪里？",
+  "note": "南美雅诺玛米环居的一种教学复原。开间数、吊床、通道与植被分布为示意。",
+  "about": "参考委内瑞拉南部与巴西北部雅诺玛米人的一种环形公共居所 shabono。模型选用带中央空地、双坡搭接叶顶的形式。不同社区的居住方式与房屋尺度有差异。",
+  "route": "从林边的通道穿过檐下，到中央空地。对面的火塘旁有一条通道，进去能看到藤绑木柱和悬吊的床面。",
+  "intro": "站到中央向四周看。没有一道道隔墙，怎么找出一家人的生活区域？",
+  "compare": "走一遍公共空间",
+  "models": [
+    "M06",
+    "M23"
+  ],
+  "materials": [
+    "thatch_roof",
+    "forest_floor"
+  ],
+  "night": "火光",
+  "refs": "<a href=\"https://www.survivalinternational.org/peoples/yanomami\" target=\"_blank\" rel=\"noopener\">雅诺玛米社群</a>　<a href=\"https://habitatio.epitesz.bme.hu/en/portfolio/yanomami-shabono/\" target=\"_blank\" rel=\"noopener\">建筑类型资料</a>　<a href=\"https://archeyes.com/yanomami-communal-shabono/\" target=\"_blank\" rel=\"noopener\">双坡搭接实例</a>"
+}

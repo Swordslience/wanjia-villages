@@ -1,0 +1,26 @@
+[
+  {
+    "src": "Mud_Plastered_Wall_ti4mcjycw_4K_BaseColor.jpg",
+    "out": "M21_diff.webp",
+    "size": 2048,
+    "q": 86,
+    "bytes": 686894,
+    "sha256": "4853a7d995418bdbd5d7ed7f5c326dcb26354fdeeb535e34bb25022e5b78ced9"
+  },
+  {
+    "src": "Mud_Plastered_Wall_ti4mcjycw_4K_Normal.jpg",
+    "out": "M21_norm.webp",
+    "size": 1024,
+    "q": 83,
+    "bytes": 379774,
+    "sha256": "e5e33ae59b82ebbc9995bfa4381256847eda40da852b8a7cbbf98b244cae1426"
+  },
+  {
+    "src": "Mud_Plastered_Wall_ti4mcjycw_4K_Roughness.jpg",
+    "out": "M21_rough.webp",
+    "size": 1024,
+    "q": 78,
+    "bytes": 6354,
+    "sha256": "379916259d71284e2f876176f72581970ba1067e340d0580e52be66765f51c83"
+  }
+]

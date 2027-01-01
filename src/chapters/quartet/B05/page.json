@@ -1,0 +1,18 @@
+{
+  "name": "古希腊庭院住宅",
+  "region": "古典时期 · 雅典　·　第 15 站",
+  "lab": "庭院拆解",
+  "heading": "一扇街门怎样通向一家人的生活？",
+  "note": "院落、织机与取水人物来自雅典原章。后室的陈设和用途是教学推演。",
+  "about": "沿用雅典场景中参照古典时期营建方式设计的庭院住宅示意。保留不对称围合、原有屋顶、四柱廊、井栏与作坊。后室陈设与用途为教学推演。",
+  "route": "从街门穿过狭长门道，先向左看织机与陶器，再沿井边穿过柱廊，进后室回望。",
+  "intro": "在街巷、庭院和后室各停一次。哪些活动从街道看不到？",
+  "compare": "跟着家务路线走",
+  "models": [],
+  "materials": [],
+  "packs": [
+    "oikos"
+  ],
+  "night": "灯夜",
+  "refs": "<a href=\"https://www.cambridge.org/core/books/abs/ancient-greek-housing/classical-athens-and-attica/253AC834467EB4E798210893AB80C0CE\" target=\"_blank\" rel=\"noopener\">剑桥 · 雅典与阿提卡</a>"
+}

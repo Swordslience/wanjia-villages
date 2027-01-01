@@ -1,0 +1,19 @@
+{
+  "id": 1,
+  "name": "ch_01_baogushi.glb",
+  "sourceBytes": 150146908,
+  "sourceSha256": "0c80b6e7d45994a858e69cf6e7f4b027a052cdfcdc5d804561e17abb619f4710",
+  "trianglesBefore": 4868414,
+  "triangles": 229992,
+  "vertices": 131396,
+  "errorLimit": 0.00056,
+  "meshoptError": 0.00021142882178537548,
+  "geometryBytes": 1505035,
+  "textureBytes": [
+    1791684,
+    163382,
+    637216
+  ],
+  "bytes": 4099556,
+  "sha256": "7b072ef685491a1624b128c34de8f811499909e7b24c2edfa7fd48c4726ae6f7"
+}

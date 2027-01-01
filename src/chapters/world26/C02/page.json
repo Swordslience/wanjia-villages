@@ -1,0 +1,20 @@
+{
+  "name": "阿尔贝罗贝洛石顶屋",
+  "region": "意大利 · 普利亚　·　第 24 站",
+  "lab": "拆石顶",
+  "heading": "方房间怎样托起圆锥形石顶？",
+  "note": "以阿尔贝罗贝洛的多锥顶住宅为原型，三间的组合、石层数和室内陈设为教学推演。",
+  "about": "从白墙上的拱门进入，仰望四角过渡处。比较顶内的厚石圈与屋外一层层向下搭接的薄片石。",
+  "route": "由石巷入主间，左右可穿过拱口，分别到寝间和灶间。",
+  "intro": "屋顶里外，哪一层用的石片更薄？",
+  "compare": "切过三座石顶",
+  "models": [
+    "M01"
+  ],
+  "materials": [
+    "bj_flagstone"
+  ],
+  "packs": [],
+  "night": "灯夜",
+  "refs": "<a href=\"https://whc.unesco.org/en/list/787/\" target=\"_blank\" rel=\"noopener\">联合国教科文组织 · 石顶屋</a>　<a href=\"https://unesco.cultura.gov.it/en/projects/i-trulli-di-alberobello/\" target=\"_blank\" rel=\"noopener\">意大利文化部 · 阿尔贝罗贝洛</a>"
+}

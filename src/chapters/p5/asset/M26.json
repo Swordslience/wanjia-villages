@@ -1,0 +1,26 @@
+[
+  {
+    "src": "Fresh_Snow_ugkieimdy_4K_BaseColor.jpg",
+    "out": "M26_diff.webp",
+    "size": 2048,
+    "q": 86,
+    "bytes": 47690,
+    "sha256": "c992476f9c2ff1a90bb26fcfd1d8081ebd6310109641bf26e91752b9fbff556f"
+  },
+  {
+    "src": "Fresh_Snow_ugkieimdy_4K_Normal.jpg",
+    "out": "M26_norm.webp",
+    "size": 1536,
+    "q": 85,
+    "bytes": 870246,
+    "sha256": "ac5278b7199a5e2307fe10ca497f4c5f3a915eec372545dfc5f0d156fbfe6b96"
+  },
+  {
+    "src": "Fresh_Snow_ugkieimdy_4K_Roughness.jpg",
+    "out": "M26_rough.webp",
+    "size": 1024,
+    "q": 78,
+    "bytes": 1930,
+    "sha256": "193c23746525c70ad9df01d21c635ce213821c6537c0e447e10f682e12819d7e"
+  }
+]

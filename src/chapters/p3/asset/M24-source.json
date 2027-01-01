@@ -1,0 +1,35 @@
+{
+  "code": "M24",
+  "name": "Stones and Pebbles Pack",
+  "author": "Quixel Megascans",
+  "uid": "9be30f80-f513-4fac-8d67-99e338c585ba",
+  "source": "https://www.fab.com/listings/9be30f80-f513-4fac-8d67-99e338c585ba",
+  "date": "2026-12-30",
+  "license": "Fab Standard License",
+  "licenseURL": "https://www.fab.com/eula",
+  "options": [
+    {
+      "group": "standard",
+      "isFree": true,
+      "listingLicenseId": "9b6ee1d6-7d6c-4c07-90c9-d86ffd50fe4f",
+      "name": "Personal",
+      "offerId": "fc153ea4bc83489f8e2d4f6a0df2e72d",
+      "priceInfo": null,
+      "slug": "personal",
+      "uid": "eec3bdd5-ba7a-45a8-b15d-67462b9630f6"
+    },
+    {
+      "group": "standard",
+      "isFree": true,
+      "listingLicenseId": "9463ac8d-771a-48bd-aa83-98d2bffc1045",
+      "name": "Professional",
+      "offerId": "ba8daeb1284c4a338541e8ee6c538ec8",
+      "priceInfo": null,
+      "slug": "professional",
+      "uid": "eec3bdd5-ba7a-45a8-b15d-67462b9630f9"
+    }
+  ],
+  "sourceFile": "stones_and_pebbles_pack_ukhkbediw_ue_high.zip",
+  "size": 77064830,
+  "sha256": "CB742D58FB3017F21B410FA8AE40F6D45D951C446E24F40C3726580A18CAE442"
+}

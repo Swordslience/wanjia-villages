@@ -1,0 +1,19 @@
+{
+  "id": 3,
+  "name": "ch_03_taishiyi.glb",
+  "sourceBytes": 36272108,
+  "sourceSha256": "c8a02387f9de1e1aee2e94ff52d39868afd6d861735d3def300b58567f6b934f",
+  "trianglesBefore": 4983340,
+  "triangles": 161998,
+  "vertices": 94570,
+  "errorLimit": 0.00054,
+  "meshoptError": 0.00017794618906918913,
+  "geometryBytes": 1013827,
+  "textureBytes": [
+    783946,
+    155986,
+    242938
+  ],
+  "bytes": 2198972,
+  "sha256": "5c193b8a315d2aa4fada8b8f9c713789ea9bd77f1b51f24cfbc90e49c7b2e63a"
+}

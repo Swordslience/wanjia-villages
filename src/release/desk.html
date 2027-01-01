@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>万家灯火 · 声音设计试听台</title>
+<style>
+*{box-sizing:border-box}
+:root{
+  --bg:#f7f4eb; --ink:#1b322e; --sub:#6b695e; --line:#c9c5b8; --card:#fffdf7;
+  --accent:#9e3f2b; --accent2:#efca91; --ok:#3d6b52; --warn:#8a6a2c; --no:#8c8a80;
+  --serif:"Songti SC","SimSun","Noto Serif CJK SC",serif;
+}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:15px/1.6 "Microsoft YaHei","PingFang SC",sans-serif}
+button,input,select{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e9a349;outline-offset:2px}
+header{display:flex;align-items:center;gap:16px;padding:14px 20px;border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
+header b{background:var(--accent);color:#fff0dc;font:700 14px/1.05 var(--serif);padding:5px;outline:1px solid #f4ddd2;outline-offset:-3px;border-radius:3px}
+header h1{font:700 20px/1.2 var(--serif);letter-spacing:.14em;margin:0}
+header small{color:var(--sub);letter-spacing:.08em}
+header .sp{flex:1}
+#startBtn{background:var(--accent);color:#fff0dc;padding:9px 18px;border-radius:4px;font-weight:600}
+#startBtn[aria-pressed=true]{background:var(--ok)}
+#status{font-size:13px;color:var(--sub);min-width:16em;text-align:right}
+main{display:grid;grid-template-columns:270px minmax(0,1fr) 320px;gap:0;height:calc(100% - 57px)}
+aside,section{overflow:auto;padding:16px 18px}
+aside{border-right:1px solid var(--line);background:#f3efe4}
+aside:last-child{border-right:0;border-left:1px solid var(--line)}
+h2{font:600 16px/1.4 var(--serif);letter-spacing:.08em;margin:0 0 10px}
+h3{font:600 14px/1.4 var(--serif);margin:16px 0 6px;color:var(--sub)}
+#query{width:100%;padding:7px 9px;border:1px solid var(--line);border-radius:4px;background:#fff}
+#stations{list-style:none;margin:10px 0 0;padding:0}
+#stations li button{display:flex;gap:8px;width:100%;text-align:left;padding:6px 8px;border-radius:4px;align-items:baseline}
+#stations li button:hover{background:#e9e4d6}
+#stations li button[aria-current=true]{background:var(--accent);color:#fff0dc}
+#stations .n{font:italic 15px Georgia,serif;min-width:1.6em;opacity:.85}
+#stations .o{font-size:12px;opacity:.7;margin-left:auto;white-space:nowrap}
+.tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:9px;border:1px solid var(--line);color:var(--sub);background:#fff}
+.tag.nec{color:var(--ok);border-color:#b9cfc2}
+.tag.opt{color:var(--warn);border-color:#e0cfa5}
+.tag.no{color:var(--no);border-color:#dcd9cf}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:12px 14px;margin-bottom:14px}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.row+.row{margin-top:8px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:5px;overflow:hidden;background:#fff}
+.seg button{padding:6px 13px;border-right:1px solid var(--line)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fffbef}
+label.sw{display:inline-flex;align-items:center;gap:7px;cursor:pointer}
+input[type=range]{width:130px;accent-color:var(--accent)}
+.muted{color:var(--sub);font-size:13px}
+#stationTitle{font:700 24px/1.3 var(--serif);letter-spacing:.06em;margin:0}
+#stationMeta{color:var(--sub);font-size:13px;margin-top:2px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:5px 6px;border-bottom:1px solid #e7e3d8;vertical-align:top}
+th{color:var(--sub);font-weight:600;white-space:nowrap}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.layer-name{font-weight:600}
+.why{color:var(--sub);font-size:12px}
+#notes p{margin:6px 0}
+#notes ul{margin:6px 0;padding-left:1.2em}
+#lib button.play{display:block;width:100%;text-align:left;padding:7px 9px;border:1px solid var(--line);border-radius:5px;background:#fff;margin-bottom:6px}
+#lib button.play[aria-pressed=true]{background:var(--ink);color:#fffbef}
+#lib .d{font-size:12px;opacity:.75}
+#lib .sz{float:right;font-size:12px;opacity:.7;font-variant-numeric:tabular-nums}
+pre{background:#f1ede2;border:1px solid var(--line);border-radius:5px;padding:10px;overflow:auto;font-size:12px;max-height:320px}
+.bar{height:6px;background:#e6e1d4;border-radius:3px;overflow:hidden;min-width:70px}
+.bar i{display:block;height:100%;background:var(--accent)}
+.hide{display:none}
+#lib .play{line-height:1.5}#lib .play b{font-size:15px}#lib .play .muted{font-size:11px}
+main{height:calc(100dvh - 69px)}
+aside,section,.card{min-width:0}.card{overflow-x:auto}select{max-width:100%}
+#bgmInfo{flex-basis:100%}
+#stations .o{white-space:normal;text-align:right;max-width:90px}
+#stations li button span:nth-child(2){flex:1}#layerBody .why{overflow-wrap:anywhere}
+@media(max-width:1180px){
+ main{grid-template-columns:215px minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(160px,28vh)}
+ main>aside:first-child{grid-row:1/3}
+ aside:last-child{border-top:1px solid var(--line);grid-column:2;border-left:none}
+ #libAmb,#libBgm{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:6px}
+ header small{display:none}
+}
+@media(max-width:820px){
+ header{flex-wrap:wrap;gap:6px;padding:9px 12px}header h1{font-size:17px;letter-spacing:.06em}
+ #startBtn{padding:7px 11px;white-space:nowrap}
+ #status{order:4;flex:0 0 100%;text-align:left;min-width:0;font-size:12px}
+ main{display:block;height:auto}aside,section{padding:12px 14px}
+ #stations{max-height:124px;overflow:auto}aside h2{display:none}
+ aside:last-child{border-left:none}.row{gap:6px}.row label{margin-left:0!important}
+ #stationTitle{font-size:20px}.seg button{padding:5px 10px}#stationMeta{margin:0 0 6px}
+ #viewSel{width:100%}
+}
+@media(max-width:560px){
+ #timeSeg{margin-right:0}.card:first-child .row{display:grid;grid-template-columns:auto 1fr}.card:first-child .row .muted{margin:0!important}.card:first-child .seg{justify-self:start}#viewSel{grid-column:1/3}
+ table,tbody{display:block}thead{display:none}
+ #layerBody tr{display:grid;grid-template-columns:28px 1fr auto;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+ #layerBody td{border:0;padding:4px}
+ #layerBody td:nth-child(4){grid-row:3;grid-column:2;text-align:left}
+ #layerBody td:nth-child(5){grid-row:2;grid-column:2/4}
+ #layerBody td:nth-child(5) input{width:100%}
+ #layerBody td:nth-child(6){grid-row:3;grid-column:3}
+}
+</style>
+</head>
+<body>
+<header>
+  <b>万家<br>灯火</b>
+  <h1>声音设计试听台</h1>
+  <small>37 站 · 环境声与原创背景音乐</small>
+  <span class="sp"></span>
+  <span id="status">尚未启动声音</span>
+  <button id="startBtn" aria-pressed="false">启动声音</button>
+</header>
+
+<main>
+  <aside aria-label="站点列表">
+    <h2>站点</h2>
+    <input id="query" type="search" placeholder="搜索站序、地点或名称" aria-label="搜索站点">
+    <ul id="stations"></ul>
+  </aside>
+
+  <section aria-label="当前站点">
+    <div class="card">
+      <p id="stationMeta" class="muted"></p>
+      <h2 id="stationTitle">请选择站点</h2>
+      <div class="row" style="margin-top:10px">
+        <span class="muted">时段</span>
+        <div class="seg" id="timeSeg" role="group" aria-label="时段"></div>
+        <span class="muted" style="margin-left:10px">空间</span>
+        <div class="seg" id="spaceSeg" role="group" aria-label="空间">
+          <button data-space="outdoor" aria-pressed="true">室外</button>
+          <button data-space="indoor" aria-pressed="false">室内</button>
+        </div>
+        <select id="viewSel" aria-label="按机位自动切换室内外" title="选择机位可自动切换室内外"></select>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>总控</h2>
+      <div class="row">
+        <label class="sw"><input type="checkbox" id="envOn" checked> 环境声</label>
+        <input type="range" id="envVol" min="0" max="150" value="100" aria-label="环境声音量">
+        <span class="muted" id="envVolRead">100%</span>
+        <label class="sw" style="margin-left:14px"><input type="checkbox" id="bgmOn"> 背景音乐</label>
+        <input type="range" id="bgmVol" min="0" max="150" value="65" aria-label="背景音乐音量">
+        <span class="muted" id="bgmVolRead">65%</span>
+      </div>
+      <div class="row">
+        <span class="muted">主音量</span>
+        <input type="range" id="masterVol" min="0" max="120" value="70" aria-label="主音量">
+        <span class="muted" id="masterRead">70%</span>
+        <button id="stopAll" class="tag" style="margin-left:auto">全部停止</button>
+      </div>
+      <div class="row">
+        <span class="muted">当前音乐</span>
+        <select id="bgmSel" aria-label="背景音乐选择"></select>
+        <span class="muted" id="bgmInfo"></span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>本站声音图层</h2>
+      <table>
+        <thead><tr><th style="width:2.2em">用</th><th>图层</th><th>空间</th><th>当前增益</th><th style="width:150px">音量</th><th>必要性</th></tr></thead>
+        <tbody id="layerBody"></tbody>
+      </table>
+      <p class="muted" id="layerHint"></p>
+    </div>
+
+    <div class="card" id="notes">
+      <h2>配置说明</h2>
+      <div id="notesBody"></div>
+      <h3>本站配置 JSON</h3>
+      <pre id="jsonView"></pre>
+    </div>
+  </section>
+
+  <aside id="lib" aria-label="素材库">
+    <h2>素材库 · 单独试听</h2>
+    <p class="muted">先启动声音。单独试听时暂停混音，再点同一首恢复。</p>
+    <h3>环境声</h3>
+    <div id="libAmb"></div>
+    <h3>背景音乐</h3>
+    <div id="libBgm"></div>
+    <h3>体积</h3>
+    <p class="muted" id="sizeInfo"></p>
+  </aside>
+</main>
+
+<script src="config.js"></script>
+<script>
+(function(){
+'use strict';
+var CFG = window.WJ_CONFIG;
+if(!CFG){document.getElementById('status').textContent='缺少 config.js';return;}
+var ASSETS = {}; CFG.assets.forEach(function(a){ASSETS[a.id]=a;});
+var STATIONS = CFG.stations;
+
+/* ---------------- 状态 ---------------- */
+var MAKEUP=1.0;
+var S = {
+  started:false, station:null, time:'day', indoor:false,
+  envOn:true, envVol:1, bgmOn:false, bgmVol:0.65, master:0.70, camera:"",
+  bgmId:null, layers:[], solo:null, userLayer:{}
+};
+
+/* ---------------- 音频引擎 ---------------- */
+var ctx=null, master=null, envBus=null, bgmBus=null, limiter=null, analyser=null;
+var cache={};
+
+function b64ToBuf(b64){
+  var bin=atob(b64), n=bin.length, u8=new Uint8Array(n);
+  for(var i=0;i<n;i++) u8[i]=bin.charCodeAt(i);
+  return u8.buffer;
+}
+window.WJ_ASSET=function(o){ (window.__WJ__=window.__WJ__||{})[o.id]=o; };
+
+function loadAsset(id){
+  const bank=cache,ac=ctx;
+  if(bank[id])return bank[id];
+  const t=new Promise((resolve,reject)=>{
+    let s=document.createElement('script');s.src='assets/'+id+'.js';
+    s.onload=async()=>{
+      s.remove();const meta=(window.__WJ__||{})[id];
+      try{
+        if(!meta)throw Error('缺少素材 '+id);
+        const bytes=b64ToBuf(meta.b64);delete meta.b64;delete window.__WJ__[id];
+        const buf=await ac.decodeAudioData(bytes);
+        resolve({meta,buf});
+      }catch(e){reject(e)}
+    };
+    s.onerror=()=>{s.remove();reject(Error('无法载入 '+id))};
+    document.head.appendChild(s);
+  });
+  bank[id]=t;
+  t.then(()=>{if(bank[id]===t)delete bank[id]},()=>{delete bank[id]});
+  return t;
+}
+function loopPoints(buf, meta){
+  // 素材本身就是一个完整循环周期；解码后若带编码延迟/填充，
+  // 取居中的一段“周期长度”窗口，任何偏移下都仍是完整周期，接缝不受影响。
+  var n=buf.length;
+  var L=Math.min(Math.round((meta.loopSeconds||(meta.loopSamples/44100))*buf.sampleRate), n);
+  var start=Math.max(0,(n-L)/2)/buf.sampleRate;
+  return {start:start, end:start+L/buf.sampleRate, len:L/buf.sampleRate};
+}
+
+function Voice(assetId, bus){
+  this.id=assetId; this.bus=bus; this.src=null; this.gain=null; this.filter=null; this.ready=false;
+}
+Voice.prototype.build=function(res){
+  var buf=res.buf, lp=loopPoints(buf, res.meta);
+  var src=ctx.createBufferSource();
+  src.buffer=buf; src.loop=true; src.loopStart=lp.start; src.loopEnd=lp.end;
+  var f=ctx.createBiquadFilter(); f.type='lowpass'; f.frequency.value=19000; f.Q.value=-3;
+  var g=ctx.createGain(); g.gain.value=0;
+  src.connect(f); f.connect(g); g.connect(this.bus);
+  var off=lp.start+(this.id.startsWith('bgm_')?0:Math.random()*(lp.end-lp.start)*0.75);
+  src.start(0, off);
+  this.src=src; this.filter=f; this.gain=g; this.ready=true; this.meta=res.meta;
+  this.loopStart=lp.start; this.loopEnd=lp.end; this.bufLen=buf.length;
+};
+Voice.prototype.set=function(gain, lp, tau){
+  if(!this.ready) return;
+  var t=ctx.currentTime;
+  this.gain.gain.cancelScheduledValues(t);
+  this.gain.gain.setTargetAtTime(Math.max(0,gain), t, tau);
+  var target=(lp&&lp>0)?lp:19000;
+  this.filter.frequency.cancelScheduledValues(t);
+  this.filter.frequency.setTargetAtTime(target, t, tau);
+};
+Voice.prototype.stop=function(fade){
+  var self=this; if(!this.ready) return;
+  var t=ctx.currentTime, tau=Math.max(0.05,fade/3);
+  this.gain.gain.cancelScheduledValues(t);
+  this.gain.gain.setTargetAtTime(0, t, tau);
+  try{ this.src.stop(t+fade+0.3); }catch(e){}
+  setTimeout(function(){ try{self.src.disconnect();self.gain.disconnect();self.filter.disconnect();}catch(e){} }, (fade+0.6)*1000);
+  this.ready=false;
+};
+
+function startCtx(){
+  var AC=window.AudioContext||window.webkitAudioContext;
+  try{ ctx=new AC({sampleRate:44100}); }catch(e){ ctx=new AC(); }
+  master=ctx.createGain(); master.gain.value=S.master*MAKEUP;
+  limiter=ctx.createDynamicsCompressor();
+  limiter.threshold.value=-3; limiter.knee.value=3; limiter.ratio.value=4;
+  limiter.attack.value=0.005; limiter.release.value=0.25;
+  master.connect(limiter); limiter.connect(ctx.destination);
+  analyser=ctx.createAnalyser(); analyser.fftSize=2048; limiter.connect(analyser);
+  envBus=ctx.createGain(); envBus.gain.value=S.envOn?S.envVol:0; envBus.connect(master);
+  bgmBus=ctx.createGain(); bgmBus.gain.value=S.bgmOn?S.bgmVol:0; bgmBus.connect(master);
+}
+
+/* ---------------- 混音计算 ---------------- */
+function bgmGainOf(st){
+  if(!st||!st.bgm) return 0;
+  return (st.bgm.gain||0.3)*((st.level)||1);
+}
+
+function stKey(cfg){return S.station.id+'/'+cfg.asset}
+function layerMix(L){
+  var cfg=L.cfg, u=S.userLayer[stKey(cfg)]||{on:cfg.enabled!==false,vol:1};
+  var tm=(cfg.time&&cfg.time[S.time]!==undefined)?cfg.time[S.time]:1;
+  var sp=S.indoor?cfg.indoor:cfg.outdoor;
+  var trim=(S.station&&S.station.level)?S.station.level:1;
+  var idx=S.station.views.findIndex(v=>v.name===S.camera);
+  var g=(cfg.viewTrim?.[idx]??1)*cfg.gain*tm*(sp?sp.gain:1)*(u.on?1:0)*u.vol*trim;
+  return {gain:g, lp:(sp&&sp.lowpass)?sp.lowpass:0};
+}
+
+function applyMix(tau){
+  if(!ctx){if(!document.activeElement?.matches('#layerBody input'))renderLayerTable();return;}
+  var t=ctx.currentTime;
+  envBus.gain.setTargetAtTime(!S.solo&&S.envOn?S.envVol:0, t, 0.08);
+  bgmBus.gain.setTargetAtTime(!S.solo&&S.bgmOn?S.bgmVol:0, t, 0.08);
+  master.gain.setTargetAtTime(S.master*MAKEUP, t, 0.08);
+  S.layers.forEach(function(L){
+    if(!L.voice||!L.voice.ready) return;
+    var m=layerMix(L);
+    L.voice.set(m.gain, m.lp, tau||0.6);
+  });
+  if(S.bgmVoice&&S.bgmVoice.ready){
+    S.bgmVoice.set(S.bgmGain||0, 0, tau||0.8);
+  }
+  if(!document.activeElement?.matches('#layerBody input'))renderLayerTable();
+  else document.querySelectorAll('#layerBody tr').forEach(function(tr,i){
+    const m=layerMix({cfg:S.station.layers[i]});tr.cells[3].textContent=m.gain.toFixed(2)+(m.lp?' 低通 '+m.lp+'Hz':'');
+  });
+}
+
+/* ---------------- 站点装载 ---------------- */
+function loadStation(st, fade){
+  fade=fade||2.2;
+  if(!ctx) return;
+  var old=S.layers; var oldBgm=S.bgmVoice;
+  S.station=st; S.bgmId=null;
+  old.forEach(function(L){ if(L.voice) L.voice.stop(fade*0.6); });
+  if(oldBgm) oldBgm.stop(fade*0.8);
+  S.layers=[]; S.bgmVoice=null;
+  var tau=fade/3;
+  st.layers.forEach(function(cfg){
+    var L={cfg:cfg, voice:new Voice(cfg.asset, envBus)};
+    S.layers.push(L);
+    loadAsset(cfg.asset).then(function(res){
+      if(S.layers.indexOf(L)<0) return;
+      L.voice.build(res);
+      var m=layerMix(L);
+      L.voice.set(m.gain, m.lp, tau);
+      renderLayerTable();
+    }).catch(function(e){ setStatus(e.message); });
+  });
+  var bgmId=st.bgm&&st.bgm[S.time];
+  S.bgmId=bgmId||null;
+  if(bgmId&&S.bgmOn){
+    S.bgmId=bgmId; S.bgmGain=bgmGainOf(st);
+    var v=new Voice(bgmId, bgmBus); S.bgmVoice=v;
+    loadAsset(bgmId).then(function(res){
+      if(S.bgmVoice!==v) return;
+      v.build(res); v.set(S.bgmGain, 0, tau);
+    }).catch(function(e){ setStatus(e.message); });
+  }
+  renderAll();
+}
+
+function setTime(t){
+  S.time=t;
+  var st=S.station;
+  if(st&&ctx){
+    var want=st.bgm&&st.bgm[t];
+    if(want!==S.bgmId){
+      if(S.bgmVoice) S.bgmVoice.stop(1.6);
+      S.bgmVoice=null; S.bgmId=want||null;
+      if(want&&S.bgmOn){
+        var v=new Voice(want, bgmBus); S.bgmVoice=v; S.bgmGain=bgmGainOf(st);
+        loadAsset(want).then(function(res){
+          if(S.bgmVoice!==v) return;
+          v.build(res); v.set(S.bgmGain,0,0.9);
+        }).catch(function(e){setStatus(e.message);});
+      }
+    }
+    applyMix(st.transition.time/3);
+  }
+  renderAll();
+}
+
+/* ---------------- 单独试听 ---------------- */
+function soloToggle(id){
+  if(!ctx){setStatus("请先启动声音");return;}
+  if(S.solo&&S.solo.id===id){ S.solo.voice.stop(0.2); S.solo=null; applyMix(.15);renderLib(); return; }
+  if(S.solo) S.solo.voice.stop(0.5);
+  var v=new Voice(id, master);
+  var rec={id:id, voice:v}; S.solo=rec; applyMix(.1);
+  loadAsset(id).then(function(res){ if(!ctx||S.solo!==rec)return;v.build(res);v.set(.8,0,.12); }).catch(function(e){setStatus(e.message);});
+  renderLib();
+}
+
+/* ---------------- 界面 ---------------- */
+function $(id){return document.getElementById(id);}
+function setStatus(t){$('status').textContent=t;}
+
+function renderStations(){
+  var q=$('query').value.trim().toLowerCase();
+  var ul=$('stations'); ul.innerHTML='';
+  STATIONS.forEach(function(st){
+    var hay=(st.num+' '+st.name+' '+st.origin+' '+st.id).toLowerCase();
+    if(q&&hay.indexOf(q)<0) return;
+    var li=document.createElement('li');
+    var b=document.createElement('button');
+    b.innerHTML='<span class="n">'+st.num+'</span><span>'+st.name+'</span><span class="o">'+st.origin+'</span>';
+    if(S.station===st) b.setAttribute('aria-current','true');
+    b.onclick=function(){ selectStation(st); };
+    li.appendChild(b); ul.appendChild(li);
+  });
+}
+
+function selectStation(st){
+  if(S.solo){S.solo.voice.stop(.16); S.solo=null;applyMix(.15);}
+  S.camera=''; S.indoor=false;
+  S.station=st;
+  if(!S.started){ renderAll(); return; }
+  loadStation(st, st.transition.station);
+}
+
+function renderHead(){
+  var st=S.station;
+  if(!st){ $('stationTitle').textContent='请选择站点'; $('stationMeta').textContent=''; return; }
+  $('stationTitle').textContent=st.num+'　'+st.name;
+  $('stationMeta').textContent=st.id+' · '+st.origin+' · '+st.climate+' · 时段：'+st.times.join(' / ');
+  var seg=$('timeSeg'); seg.innerHTML='';
+  ['day','dusk','night'].forEach(function(k,i){
+    var b=document.createElement('button');
+    b.textContent=st.times[i]||['昼','暮','夜'][i];
+    b.setAttribute('aria-pressed', S.time===k?'true':'false');
+    b.onclick=function(){ setTime(k); };
+    seg.appendChild(b);
+  });
+  Array.prototype.forEach.call($('spaceSeg').children,function(b){
+    b.setAttribute('aria-pressed', (b.dataset.space==='indoor')===S.indoor?'true':'false');
+  });
+  var sel=$('viewSel'); sel.innerHTML='<option value="">按机位自动切换室内外…</option>';
+  (st.views||[]).forEach(function(v){
+    var o=document.createElement('option'); o.value=v.name; o.textContent=v.name+'（'+(v.space==='indoor'?'室内':'室外')+'）';
+    sel.appendChild(o);
+  });
+  sel.value=S.camera;
+  // 背景音乐选择
+  var bs=$('bgmSel'); bs.innerHTML='<option value="">（不配音乐）</option>';
+  CFG.assets.filter(function(a){return a.kind==='bgm';}).forEach(function(a){
+    var o=document.createElement('option'); o.value=a.id; o.textContent=a.name+' · '+a.id; bs.appendChild(o);
+  });
+  bs.value=(S.started?S.bgmId:st.bgm[S.time])||'';
+  $('bgmInfo').textContent=bs.value?(ASSETS[bs.value].desc||''):'本站当前时段不配音乐';
+}
+
+function renderLayerTable(){
+  var st=S.station; var tb=$('layerBody'); tb.innerHTML='';
+  if(!st) return;
+  st.layers.forEach(function(cfg){
+    var u=S.userLayer[stKey(cfg)]||{on:cfg.enabled!==false,vol:1};
+    var L=S.layers.filter(function(x){return x.cfg===cfg;})[0];
+    var m=layerMix({cfg:cfg});
+    var tr=document.createElement('tr');
+    var necClass=cfg.necessary==='必要'?'nec':(cfg.necessary==='可选'?'opt':'no');
+    tr.innerHTML=
+      '<td><input type="checkbox" '+(u.on?'checked':'')+' aria-label="启用 '+cfg.asset+'"></td>'+
+      '<td><span class="layer-name">'+(ASSETS[cfg.asset]?ASSETS[cfg.asset].name:cfg.asset)+'</span><br><span class="why">'+cfg.asset+' · '+cfg.why+'</span></td>'+
+      '<td>'+(cfg.space==='indoor'?'室内':(cfg.space==='outdoor'?'室外':'室内外'))+'</td>'+
+      '<td class="num">'+m.gain.toFixed(2)+(m.lp?('　<span class="muted">低通 '+m.lp+'Hz</span>'):'')+'</td>'+
+      '<td><input type="range" min="0" max="150" value="'+Math.round(u.vol*100)+'" aria-label="'+cfg.asset+' 音量"></td>'+
+      '<td><span class="tag '+necClass+'">'+cfg.necessary+'</span></td>';
+    var cb=tr.querySelector('input[type=checkbox]');
+    var rg=tr.querySelector('input[type=range]');
+    cb.onchange=function(){ u.on=cb.checked; S.userLayer[stKey(cfg)]=u; applyMix(0.4); };
+    rg.oninput=function(){ u.vol=rg.value/100; S.userLayer[stKey(cfg)]=u; applyMix(0.15); };
+    tb.appendChild(tr);
+  });
+  var on=S.layers.filter(function(L){return L.voice&&L.voice.ready;}).length;
+  $('layerHint').textContent=S.started?('已载入 '+on+' / '+st.layers.length+' 个图层；增益 = 基准 × 时段 × 空间 × 机位 × 单层音量。'):'启动声音后才会真正播放。';
+}
+
+function renderNotes(){
+  var st=S.station; var box=$('notesBody'); box.innerHTML='';
+  if(!st) return;
+  function p(html){var d=document.createElement('p');d.innerHTML=html;box.appendChild(d);}
+  p('<b>是否必要：</b><span class="tag '+(st.necessity.level==='必要'?'nec':(st.necessity.level==='可选'?'opt':'no'))+'">'+st.necessity.level+'</span>　'+st.necessity.reason);
+  if(st.scene) p('<b>画面依据：</b>'+st.scene);
+  if(st.bgm) p('<b>背景音乐：</b>'+(st.bgm.why||'')+'（增益 '+st.bgm.gain+'）');
+  if(st.transition) p('<b>平滑切换：</b>换站 '+st.transition.station+' 秒；昼夜 '+st.transition.time+' 秒；室内外 '+st.transition.space+' 秒。');
+  if(st.spatial&&st.spatial.length){
+    var ul=document.createElement('ul');
+    st.spatial.forEach(function(s){
+      var li=document.createElement('li');
+      li.textContent=(ASSETS[s.asset]?ASSETS[s.asset].name:s.asset)+'：'+s.note+'（近 '+s.near+' / 远 '+s.far+'，参考距离 '+s.refDistance+' 米）';
+      ul.appendChild(li);
+    });
+    box.appendChild(ul);
+  }
+  if(st.notes) p('<b>备注：</b>'+st.notes);
+  $('jsonView').textContent=JSON.stringify(st,null,1);
+}
+
+function renderLib(){
+  function fill(el, kind){
+    el.innerHTML='';
+    CFG.assets.filter(function(a){return a.kind===kind;}).forEach(function(a){
+      var b=document.createElement('button');
+      b.className='play';
+      var pressed=S.solo&&S.solo.id===a.id;
+      b.setAttribute('aria-pressed',pressed?'true':'false');
+      b.innerHTML='<b>'+a.name+'</b> <span class="muted">'+a.id+'</span>'+
+        '<div class="d">'+a.desc+'</div>'+
+        '<div class="d">'+a.loopSeconds.toFixed(1)+' 秒循环 · '+(a.bytes/1048576).toFixed(2)+' MB</div>';
+      b.onclick=function(){ soloToggle(a.id); };
+      el.appendChild(b);
+    });
+  }
+  fill($('libAmb'),'ambience'); fill($('libBgm'),'bgm');
+  var total=CFG.assets.reduce(function(s,a){return s+a.bytes;},0);
+  $('sizeInfo').textContent='共 '+CFG.assets.length+' 个素材，合计 '+(total/1048576).toFixed(2)+' MB（MP3）。';
+}
+
+function renderAll(){ renderStations(); renderHead(); renderLayerTable(); renderNotes(); renderLib(); }
+
+/* ---------------- 事件 ---------------- */
+$('startBtn').onclick=function(){
+  if(!S.started){
+    try{startCtx();ctx.resume().catch(()=>setStatus('请再次启动声音'))}catch(e){setStatus('此设备未能启动声音');return} S.started=true;
+    this.setAttribute('aria-pressed','true'); this.textContent='关闭声音';
+    setStatus('声音已启动 · '+ctx.sampleRate+' Hz');
+    if(S.station) loadStation(S.station, 1.6);
+    renderAll();
+  } else {
+    S.started=false;
+    S.layers.forEach(function(L){ if(L.voice) L.voice.stop(0.8); });
+    if(S.bgmVoice) S.bgmVoice.stop(0.8);
+    if(S.solo) S.solo.voice.stop(0.5);
+    S.layers=[]; S.bgmVoice=null; S.solo=null; S.bgmId=null;S.bgmGain=0;
+    const retiring=ctx;
+    master.gain.cancelScheduledValues(retiring.currentTime);
+    master.gain.setTargetAtTime(0,retiring.currentTime,.012);
+    const close=()=>retiring.close().catch(()=>{});
+    if(document.hidden)close();else setTimeout(close,96);
+    ctx=null; analyser=null; cache={};master=envBus=bgmBus=limiter=null;
+    this.setAttribute('aria-pressed','false'); this.textContent='启动声音';
+    setStatus('已停止');
+    renderAll();
+  }
+};
+$('query').oninput=renderStations;
+$('envOn').onchange=function(){S.envOn=this.checked;applyMix(0.2);};
+$('bgmOn').onchange=function(){
+  S.bgmOn=this.checked;
+  if(ctx&&S.station){
+    if(!S.bgmOn){if(S.bgmVoice)S.bgmVoice.stop(.24);S.bgmVoice=null;}
+    else if(S.bgmId){$('bgmSel').value=S.bgmId;$('bgmSel').onchange();}
+  }
+  applyMix(0.2);
+};
+$('envVol').oninput=function(){S.envVol=this.value/100;$('envVolRead').textContent=this.value+'%';applyMix(0.1);};
+$('bgmVol').oninput=function(){S.bgmVol=this.value/100;$('bgmVolRead').textContent=this.value+'%';applyMix(0.1);};
+$('masterVol').oninput=function(){S.master=this.value/100;$('masterRead').textContent=this.value+'%';applyMix(0.1);};
+Array.prototype.forEach.call($('spaceSeg').children,function(b){
+  b.onclick=function(){ S.camera=''; S.indoor=(b.dataset.space==='indoor'); applyMix((S.station?.transition.space||2.1)/3); renderHead(); };
+});
+$('viewSel').onchange=function(){
+  var st=S.station; if(!st) return;
+  var v=(st.views||[]).filter(function(x){return x.name===this.value;}.bind(this))[0];
+  S.camera=v?v.name:''; if(!v){applyMix(.25);return} if(v){ S.indoor=(v.space==='indoor'); applyMix((S.station?.transition.space||2.1)/3); renderHead(); }
+};
+$('bgmSel').onchange=function(){
+  var st=S.station; if(!st||!ctx){renderHead(); setStatus("请先启动声音");return;}
+  var id=this.value||null;
+  if(S.bgmVoice) S.bgmVoice.stop(1.2);
+  S.bgmVoice=null; S.bgmId=id;
+  if(id){
+    S.bgmOn=true;$('bgmOn').checked=true;applyMix(.1);
+    var v=new Voice(id,bgmBus); S.bgmVoice=v; S.bgmGain=bgmGainOf(st);
+    loadAsset(id).then(function(res){ if(S.bgmVoice!==v)return; v.build(res); v.set(S.bgmGain,0,0.8); }).catch(e=>setStatus(e.message));
+  }
+  $('bgmInfo').textContent=id?(ASSETS[id].desc||''):'本站当前时段不配音乐';
+};
+$('stopAll').onclick=function(){if(S.started)$('startBtn').click()};
+document.addEventListener('visibilitychange',()=>{if(ctx)(document.hidden?ctx.suspend():ctx.resume()).catch(()=>{})});
+window.addEventListener('pagehide',()=>{if(S.started)$('stopAll').click()});
+/* 初始 */
+renderAll();
+setStatus('尚未启动声音（点击右上角“启动声音”）');
+
+/* 调试接口：供自动化检查读取内部状态（不影响正常使用） */
+window.WJ_LEVEL=function(){
+  if(!analyser) return null;
+  var buf=new Float32Array(analyser.fftSize);
+  analyser.getFloatTimeDomainData(buf);
+  var s=0,p=0;
+  for(var i=0;i<buf.length;i++){ s+=buf[i]*buf[i]; var a=Math.abs(buf[i]); if(a>p) p=a; }
+  return {rms:20*Math.log10(Math.sqrt(s/buf.length)+1e-9), peak:20*Math.log10(p+1e-9)};
+};
+window.WJ_DEBUG=function(){
+  return {
+    started:S.started,
+    ctxState:ctx?ctx.state:null,
+    sampleRate:ctx?ctx.sampleRate:null,
+    station:S.station?S.station.id:null,
+    time:S.time, indoor:S.indoor,
+    layers:S.layers.map(function(L){
+      return {asset:L.cfg.asset, ready:!!(L.voice&&L.voice.ready),
+              gain:L.voice&&L.voice.gain?L.voice.gain.gain.value:null,
+              loopStart:L.voice?L.voice.loopStart:null,
+              loopEnd:L.voice?L.voice.loopEnd:null,
+              bufLen:L.voice?L.voice.bufLen:null,
+              loopSamples:L.voice&&L.voice.meta?L.voice.meta.loopSamples:null};
+    }),
+    bgm:S.bgmVoice?{id:S.bgmVoice.id, ready:S.bgmVoice.ready,
+                    loopStart:S.bgmVoice.loopStart, loopEnd:S.bgmVoice.loopEnd,
+                    bufLen:S.bgmVoice.bufLen,
+                    loopSamples:S.bgmVoice.meta?S.bgmVoice.meta.loopSamples:null}:null,
+    solo:S.solo?{id:S.solo.id, ready:S.solo.voice.ready}:null
+  };
+};
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+{
+  "id": "M24",
+  "triangles": 41930,
+  "images": [
+    {
+      "name": "base",
+      "side": 1024,
+      "bytes": 209084
+    },
+    {
+      "name": "normal",
+      "side": 1024,
+      "bytes": 193478
+    },
+    {
+      "name": "orm",
+      "side": 512,
+      "bytes": 5704
+    }
+  ],
+  "variants": [
+    {
+      "name": "ukhkbediw_LOD0_TIER1_000",
+      "dimensions": [
+        0.06,
+        0.0393,
+        0.0382
+      ],
+      "triangles": 7882,
+      "splitEdges": 770,
+      "vertexNormals": true
+    },
+    {
+      "name": "ukhkbediw_LOD0_TIER1_001",
+      "dimensions": [
+        0.0592,
+        0.045,
+        0.0427
+      ],
+      "triangles": 6080,
+      "splitEdges": 644,
+      "vertexNormals": true
+    },
+    {
+      "name": "ukhkbediw_LOD0_TIER1_002",
+      "dimensions": [
+        0.0638,
+        0.045,
+        0.0494
+      ],
+      "triangles": 6410,
+      "splitEdges": 590,
+      "vertexNormals": true
+    },
+    {
+      "name": "ukhkbediw_LOD0_TIER1_003",
+      "dimensions": [
+        0.07,
+        0.0395,
+        0.0568
+      ],
+      "triangles": 5202,
+      "splitEdges": 492,
+      "vertexNormals": true
+    },
+    {
+      "name": "ukhkbediw_LOD0_TIER1_004",
+      "dimensions": [
+        0.07,
+        0.0348,
+        0.0475
+      ],
+      "triangles": 4816,
+      "splitEdges": 474,
+      "vertexNormals": true
+    },
+    {
+      "name": "ukhkbediw_LOD0_TIER1_005",
+      "dimensions": [
+        0.085,
+        0.0652,
+        0.0487
+      ],
+      "triangles": 5332,
+      "splitEdges": 538,
+      "vertexNormals": true
+    },
+    {
+      "name": "ukhkbediw_LOD0_TIER1_006",
+      "dimensions": [
+        0.0618,
+        0.035,
+        0.0399
+      ],
+      "triangles": 6208,
+      "splitEdges": 454,
+      "vertexNormals": true
+    }
+  ],
+  "bytes": 763772,
+  "sha256": "17a7e1b42149efb616fce30292ad70f202a5b808c5a183ea275b01d1d2a701a1"
+}

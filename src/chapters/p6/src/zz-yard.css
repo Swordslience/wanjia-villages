@@ -1,0 +1,10 @@
+#shade{background:linear-gradient(180deg,#1b110a91,transparent 20%,transparent 63%,#140e0a39 70%,#100e0cda 100%)}
+section,.glass{background-color:#18211fd9}section{background-color:#1a2321f7}
+.lab #shade{background:linear-gradient(#0b141732,transparent 18%)}
+.lab #floorTags{display:block}.lab .leveltag{transform:translate(-50%,-105%);background:#101d1aef;color:#ffdc9d;border-color:#ffe09966;pointer-events:none}.lab .leveltag:after{top:100%;left:50%;width:1px;height:14px}.lab .leveltag:before{position:absolute;content:"";left:calc(50% - 3px);top:calc(100% + 11px);width:6px;height:6px;border-radius:50%;background:#ffdc9f}
+#labPanel h2{font-size:clamp(17px,1.37vw,24px)}
+#report{border-block:1px solid #ffffff28;padding:10px 0}#report small{color:#f4c783;font-size:15px}#report p{margin:7px 0}#labPanel input{min-height:31px}#labPanel label{white-space:nowrap}.lab #labPanel label input{width:100%}
+#labNote{margin-bottom:0}
+@media(max-width:740px),(max-aspect-ratio:1.05),(max-height:630px){#report{padding:6px 0}#report p{margin:4px 0}#report small{font-size:13px}#labPanel .row button{font-size:13px;padding:6px 12px}#labPanel .row .close{height:29px;font-size:23px}.lab #labPanel .options{margin:6px 0}.lab #labPanel input{min-height:22px}.lab #labPanel h2{font-size:17px}}
+@media(max-width:410px){.logo small{font-size:9px}.logo{min-width:145px}.logo>div{font-size:19px}header{gap:5px}.lab #labPanel{padding-inline:12px}.lab .leveltag{font-size:11px;padding:3px 6px}}
+

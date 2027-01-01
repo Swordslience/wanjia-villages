@@ -1,0 +1,35 @@
+{
+  "code": "M23",
+  "name": "Mossy Rock",
+  "author": "Quixel Megascans",
+  "uid": "2983f4a4-018e-472d-a053-409a1797e79b",
+  "source": "https://www.fab.com/listings/2983f4a4-018e-472d-a053-409a1797e79b",
+  "date": "2026-12-30",
+  "license": "Fab Standard License",
+  "licenseURL": "https://www.fab.com/eula",
+  "options": [
+    {
+      "group": "standard",
+      "isFree": true,
+      "listingLicenseId": "82b22f84-37f8-4866-9789-26e3f5f23f40",
+      "name": "Personal",
+      "offerId": "4c5f88e0cace40539d21578d2632af46",
+      "priceInfo": null,
+      "slug": "personal",
+      "uid": "eec3bdd5-ba7a-45a8-b15d-67462b9630f6"
+    },
+    {
+      "group": "standard",
+      "isFree": true,
+      "listingLicenseId": "bd94c0bf-e791-459c-97f2-ddea1407daca",
+      "name": "Professional",
+      "offerId": "c29446a5f01a4b67a2575df980cf9d71",
+      "priceInfo": null,
+      "slug": "professional",
+      "uid": "eec3bdd5-ba7a-45a8-b15d-67462b9630f9"
+    }
+  ],
+  "sourceFile": "mossy_rock_pkxu2_ue_high.zip",
+  "size": 72288835,
+  "sha256": "6A1DD76392B53E1F12B63CBA2CC59276DF26A50CCC1B7C9D1A9827D8037315CF"
+}

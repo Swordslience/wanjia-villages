@@ -1,0 +1,21 @@
+{
+  "name": "提哈麦圆形草屋",
+  "region": "也门 · 红海沿岸　·　第 29 站",
+  "lab": "拆圆屋",
+  "heading": "一圈竖杆怎样收成尖顶？",
+  "note": "取提哈麦平原圆形草屋的一种构造。直径约 5.6 米，示意植物纤维外覆、内抹面与绳饰。具体草种和纹样未经原图确认。",
+  "about": "沿圆墙看竖杆和水平编束，抬头看它们在檐下怎样转向。屋内主要从门口及檐下留缝取光。",
+  "route": "沿围院走向圆屋，从前门进屋，沿内壁看坐卧处、置物架与上部绑扎。",
+  "intro": "从墙脚到顶端，木杆的方向和间距怎么变？",
+  "compare": "剖开看杆架",
+  "models": [
+    "M01"
+  ],
+  "materials": [
+    "bj_flagstone",
+    "thatch_roof"
+  ],
+  "packs": [],
+  "night": "灯夜",
+  "refs": "<a href=\"https://s3.eu-west-1.amazonaws.com/sheltercluster.org/public/docs/Yemen_Shelter%20Response%20Profiles_en_version_220930%20v2%20-%20Final.pdf#page=19\" target=\"_blank\" rel=\"noopener\">也门地方营造调查 · 第 19 页，住宅与院子</a>　<a href=\"https://s3.eu-west-1.amazonaws.com/sheltercluster.org/public/docs/Yemen_Shelter%20Response%20Profiles_en_version_220930%20v2%20-%20Final.pdf#page=42\" target=\"_blank\" rel=\"noopener\">第 42 页，杆架和墙体</a>　<a href=\"https://aaeportal.com/images/210254/round-huts-in-a-small-settlement-in-the-tih%C4%81ma-plain-yemen-\" target=\"_blank\" rel=\"noopener\">图像参照 · 提哈麦平原聚落</a>"
+}

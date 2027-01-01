@@ -1,0 +1,42 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>万家灯火 · %name%</title><style>/*style*/
+#help .row{align-items:center;justify-content:space-between}#help .close{flex:none;min-width:40px;min-height:40px}#help p{overflow-wrap:anywhere}#help .note a{display:inline-block;max-width:100%;padding:5px 0;line-height:1.45}</style></head>
+<body><div id="stage"></div><div id="veil"></div><div id="shade"></div><div id="pins" hidden></div>
+<div id="overlay"><div id="floorTags" hidden></div><div id="floorBadge" class="glass"></div>
+<header><div class="logo"><b>万家<br>灯火</b><div>%name%<small>%region%</small></div></div>
+<div class="controls"><div id="hours" class="glass"><button id="sun0">晴昼</button><button id="sun1">夕照</button><button id="sun2">%night%</button></div>
+<button id="labels" class="glass">标注</button><button id="study" class="glass">课堂探究</button>
+<button id="helpBtn" title="使用说明" aria-label="使用说明" class="glass icon">?</button>
+<button id="full" class="glass icon" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3H9 M15 3H21V9 M21 15V21H15 M9 21H3V15"/></svg></button>
+<button id="clean" class="glass icon" title="隐藏界面 H" aria-label="隐藏界面"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -2 22 12Q12 26 2 12M4 3L20 21"/><circle cx="12" cy="12" r="3.5"/></svg></button></div></header>
+<aside id="caption"><small id="count"></small><h1 id="title"></h1><p id="hint"></p></aside>
+<footer><nav class="glass" id="views" aria-label="观察位置"></nav><div id="modes"><button id="guide" class="glass">随行导览</button>
+<button class="glass" id="reverse">回身</button><button class="glass" id="walk">步行漫游</button><button class="amber" id="lab">%lab%</button></div></footer>
+<div id="walkGuide">左手推杆行走　·　右手拖动画面转头</div>
+<div id="drive">
+ <div id="pad" role="group" aria-label="行走摇杆，上前下后，左右横移或转向">
+ <div id="rimGlow"></div>
+ <svg viewBox="0 0 160 160" fill="none" aria-hidden="true">
+ <circle cx="80" cy="80" r="73" stroke="#f3d8a6" stroke-opacity=".4" stroke-dasharray="1 6.16" stroke-width="4"/>
+ <circle cx="80" cy="80" r="48" stroke="#fff6d7" stroke-opacity=".34"/>
+ <path d="M70 24L80 15 90 24M70 136L80 145 90 136M24 70L15 80 24 90M136 70L145 80 136 90" stroke="#ffedce" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+ </svg><div id="thumb"></div></div>
+ <button id="turnType" title="切换左右横移或左右转向" aria-pressed="false">↔ 左右横移</button>
+</div>
+
+<section hidden id="labPanel"><div class="row"><h2>%heading%</h2><button id="back" class="close" aria-label="返回场景">×</button></div>
+<div class="options" id="methods"></div><div id="report"><small id="pair"></small><p id="explain"></p></div>
+<label id="rangeLabel"><span id="variable"></span><input id="slide" type="range" min="0" max="100" step="1" value="0"><small id="amount"></small></label>
+<div class="options"><button id="swap"></button><button id="resetLab">复位视角</button></div><p class="note" id="labNote">%note%</p></section>
+<section id="lesson" hidden><div class="row"><h2>%heading%</h2><button class="close" aria-label="关闭">×</button></div>
+<p>%intro%</p><div id="cards"></div><button class="amber" id="tryLab">%compare%</button></section>
+<section id="help" hidden><div class="row"><h2>%name%</h2><button type="button" class="close" aria-label="关闭帮助">×</button></div>
+<p>%about%</p><p>%route%</p>
+<p>拖动环看，双击选择观察中心，滚轮或双指缩放。随行导览中点画面即可接管。步行时左手推杆行走，右手拖动转头。摇杆下方可切换横移与转向。</p>
+<p>1 至 9 和 0 切换视点。WASD 或方向键移动，Shift 加速，F 漫游，L 标注，H 隐藏，空格复位，Esc 返回。</p>
+<p class="note">联网查阅　%refs%</p>
+<button id="motion">暂停环境动画</button>
+</section></div>
+<button class="glass" id="restore" title="显示界面 H" aria-label="显示界面">◫</button>
+<div id="intro"><div><small>万　家　灯　火</small><h2>%name%</h2><p id="progress">正在布置场景…</p></div></div>
+<script>window.addEventListener('error',e=>{document.getElementById('progress').textContent='未能启动，请在支持 WebGL 2 的 Chrome 或 Edge 中打开。 '+e.message})</script><script>/*engine*/</script></body></html>
+

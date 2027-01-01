@@ -1,0 +1,21 @@
+{
+  "name": "山东荣成海草房",
+  "region": "东楮岛村　·　第 19 站",
+  "lab": "拆海草顶",
+  "heading": "一座厚草顶里藏着几层？",
+  "note": "东楮岛三间正房与围院的教学组合。坡度取约五十度，厚度、门窗、家具与院落尺寸为示意。",
+  "about": "观察石墙上方的厚草坡。把海草、黄泥与秆笆分别移开，可看到梁檩如何支起屋面。",
+  "route": "从院中石路进堂间，向右看灶台，左边看铺炕。穿过隔扇间的开口可进两侧房间。",
+  "intro": "从海边走进渔家小院，猜一猜灰褐色的屋顶下有什么。",
+  "compare": "剖开海草坡",
+  "models": [
+    "M01"
+  ],
+  "materials": [
+    "thatch_roof",
+    "bj_flagstone"
+  ],
+  "packs": [],
+  "night": "灯夜",
+  "refs": "<a href=\"https://fgw.weihai.gov.cn/art/2018/3/12/art_4184_1158933.html\" target=\"_blank\" rel=\"noopener\">威海市政府 · 东楮岛</a>　<a href=\"https://ent.people.com.cn/n1/2024/0826/c1012-40305793.html\" target=\"_blank\" rel=\"noopener\">人民网 · 荣成海草房</a>　<a href=\"https://www.archiposition.com/items/20210425100054\" target=\"_blank\" rel=\"noopener\">有方 · 地区屋面剖解</a>"
+}

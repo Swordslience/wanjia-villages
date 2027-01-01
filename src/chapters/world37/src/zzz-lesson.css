@@ -1,0 +1,3 @@
+#replay{color:#ffdda0}#replay[hidden]{display:none!important}#amount{white-space:nowrap}#labPanel .options button{font-size:13px}
+@media(max-width:500px){#labPanel .options button{font-size:12px}#labPanel #rangeLabel{gap:4px;font-size:13px}#amount{font-size:11px}}
+@media(max-width:339px){.logo small{font-size:8px!important}}

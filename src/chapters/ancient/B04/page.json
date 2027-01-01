@@ -1,0 +1,13 @@
+{
+  "name": "古埃及庭院住宅",
+  "region": "阿玛尔纳　·　第 10 站",
+  "night": "灯火",
+  "lab": "宅院剖解",
+  "heading": "中厅有屋顶，阳光怎么进来？",
+  "note": "参考新王国时期阿玛尔纳主城区较大宅院。高窗、配色、花园与器物位置为教学推演。",
+  "about": "这座宅院采用阿玛尔纳主城区较大住宅的空间关系。院落和粮仓在主屋以外，前廊之后为挑高的中厅。参考不同遗存组合展示，未逐室复原单一遗址。房屋朝向、柱数、屋顶和高窗尺寸为推演。",
+  "route": "从「院门」进来，沿石板走上三级台阶，经前廊进中厅。从红色壁龛左边的门进寝室。退回庭院，在面朝住宅时右转，可以找到磨石、粮仓和烤炉。",
+  "intro": "找到前廊的顶，再看看它比中厅的顶低多少。打开「看高窗」试试遮住上面的窗洞。",
+  "compare": "追踪院里的粮食",
+  "refs": "<a href=\"https://www.amarnaproject.com/amarna-the-place/main-city/\" target=\"_blank\" rel=\"noopener\">阿玛尔纳发掘项目</a>　<a href=\"https://escholarship.org/content/qt1k66566f/qt1k66566f.pdf#page=9\" target=\"_blank\" rel=\"noopener\">加州大学埃及学百科</a>"
+}

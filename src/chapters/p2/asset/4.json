@@ -1,0 +1,19 @@
+{
+  "id": 4,
+  "name": "ch_04_tiaoan.glb",
+  "sourceBytes": 33287044,
+  "sourceSha256": "b533f271c9bd4125b36b4d4e8e87470c3826fa60387961077002f447837ad564",
+  "trianglesBefore": 5000020,
+  "triangles": 189998,
+  "vertices": 105579,
+  "errorLimit": 0.00038,
+  "meshoptError": 0.00016422432963736355,
+  "geometryBytes": 1082899,
+  "textureBytes": [
+    663238,
+    115528,
+    178294
+  ],
+  "bytes": 2042232,
+  "sha256": "37fca2f5a929b1dca7e08bfc7bb39bcae0cfd86c51d384e2a902b5ee7ff9b680"
+}

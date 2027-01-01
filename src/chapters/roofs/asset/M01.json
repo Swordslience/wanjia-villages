@@ -1,0 +1,53 @@
+{
+  "id": "M01",
+  "triangles": 11710,
+  "images": [
+    {
+      "name": "base",
+      "side": 1024,
+      "bytes": 63694
+    },
+    {
+      "name": "normal",
+      "side": 1024,
+      "bytes": 15460
+    }
+  ],
+  "variants": [
+    {
+      "name": "SM_rbdoo_VarA",
+      "dimensions": [
+        0.6757,
+        0.2546,
+        0.643
+      ],
+      "triangles": 9150,
+      "splitEdges": 11166,
+      "vertexNormals": false
+    },
+    {
+      "name": "SM_rbdoo_VarB",
+      "dimensions": [
+        0.6021,
+        0.2113,
+        0.5761
+      ],
+      "triangles": 1190,
+      "splitEdges": 1452,
+      "vertexNormals": false
+    },
+    {
+      "name": "SM_rbdoo_VarC",
+      "dimensions": [
+        0.5977,
+        0.2631,
+        0.7468
+      ],
+      "triangles": 1370,
+      "splitEdges": 1670,
+      "vertexNormals": false
+    }
+  ],
+  "bytes": 250608,
+  "sha256": "91f6242c5446d0f72eb751cc019f4ac23e8fbf145e5b35cf31ddad18762749b1"
+}

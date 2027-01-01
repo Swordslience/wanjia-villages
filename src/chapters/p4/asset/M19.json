@@ -1,0 +1,26 @@
+[
+  {
+    "src": "Worn_Wooden_Planks_tjtkfjkfw_4K_BaseColor.jpg",
+    "out": "M19_diff.webp",
+    "size": 2048,
+    "q": 86,
+    "bytes": 559132,
+    "sha256": "059810a81fae5809fa7560d607e719e6caa851517ffb188253f0009525539cd2"
+  },
+  {
+    "src": "Worn_Wooden_Planks_tjtkfjkfw_4K_Normal.jpg",
+    "out": "M19_norm.webp",
+    "size": 1024,
+    "q": 83,
+    "bytes": 288458,
+    "sha256": "f2ebf4ebee599826ef84b9a29d0c3d03c81ad4a95f854ca934398ab15a40c22c"
+  },
+  {
+    "src": "Worn_Wooden_Planks_tjtkfjkfw_4K_Roughness.jpg",
+    "out": "M19_rough.webp",
+    "size": 1024,
+    "q": 78,
+    "bytes": 11682,
+    "sha256": "68b7ebab456fc78ef803469f9532fe1fadc88a9ebc62dbbc42821513ae4f8fbe"
+  }
+]

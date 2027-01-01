@@ -1,0 +1,23 @@
+{
+  "name": "英格兰乡村茅草屋",
+  "region": "英格兰 · 德文郡　·　第 26 站",
+  "lab": "拆麦秆顶",
+  "heading": "梳理过的麦秆怎样包住屋脊？",
+  "note": "以拉斯利村 Kelly Cross Cottage 的两室与穿堂为参照。梳理麦秆、平脊与压条取自德文郡地区工艺。梯位、家具和花园为推演。",
+  "about": "先看屋顶圆厚的檐边和右端的小斜坡。进穿堂看炉边起居，再上楼观察主椽和横向连接。",
+  "route": "从园门进入穿堂，左转到大间，右转到小间。经小间后侧上楼。",
+  "intro": "陡茅坡和圆檐都用了草，屋架与用途有什么区别？",
+  "compare": "剖开楼板与草顶",
+  "models": [
+    "M01",
+    "M06"
+  ],
+  "materials": [
+    "bj_flagstone",
+    "thatch_roof",
+    "leafy_grass"
+  ],
+  "packs": [],
+  "night": "灯夜",
+  "refs": "<a href=\"https://historicengland.org.uk/listing/heritage-gateway/results/record/c39bc47e-3b72-4a06-9863-681629e456a2/MDV37949\" target=\"_blank\" rel=\"noopener\">Historic England · 房屋记录</a>　<a href=\"https://www.thatchadvicecentre.co.uk/wp-content/uploads/2014/11/devon-thatch.pdf\" target=\"_blank\" rel=\"noopener\">德文郡茅草工艺手册</a>"
+}

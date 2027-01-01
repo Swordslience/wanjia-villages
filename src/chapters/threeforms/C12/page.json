@@ -1,0 +1,18 @@
+{
+  "name": "吐鲁番土拱民居",
+  "region": "新疆 · 吐鲁番　·　第 21 站",
+  "lab": "拆看土拱",
+  "heading": "屋顶怎样用土坯一块块砌出来？",
+  "note": "本例选三间毗连的土拱平房，另设小型晾房。拱高、砌块和室内布局为类型推演。",
+  "about": "先看主屋怎样在厚墙上起拱，再比较院里葡萄架下的阴影和东侧透空的晾房。",
+  "route": "从中门入户，经过中央厅，左看铺席，右看灶台。院内可走到葡萄架下。",
+  "intro": "看主屋和晾房的墙，哪一处更透风？",
+  "compare": "剖开看三间",
+  "models": [
+    "M01"
+  ],
+  "materials": [],
+  "packs": [],
+  "night": "灯夜",
+  "refs": "<a href=\"https://www.tlf.gov.cn/tlfs/c106441/201705/3d4be853cbe54ffeabc8c9fff480388c.shtml\" target=\"_blank\" rel=\"noopener\">吐鲁番市政府 · 传统民居</a>　<a href=\"https://courses.edx.org/c4x/PekingX/02030330x_1/asset/The_Structure_of_Folk_House.pdf#page=7\" target=\"_blank\" rel=\"noopener\">中国民居三十讲 · 新疆民居</a>　<a href=\"https://www.tlf.gov.cn/tlfs/c106440/202306/7edf81aad22346a2848b4445bf5bedeb.shtml\" target=\"_blank\" rel=\"noopener\">吐鲁番市政府 · 生土营造</a>"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "蒙古包",
+  "region": "蒙古国 · 草原　·　第 34 站",
+  "lab": "搭蒙古包",
+  "heading": "一圈木格怎样撑起整座毡房？",
+  "note": "选蒙古国五片哈那、双柱支顶的做法。彩绘、家具和屋内布置为示意。",
+  "about": "看哈那展开，再看乌尼怎样连接墙头与顶圈。",
+  "route": "从门口俯身进入，绕过中央炉具回望门框。",
+  "compare": "剖看毡房",
+  "materials": [
+    "leafy_grass"
+  ],
+  "models": [
+    "M01"
+  ],
+  "packs": [],
+  "intro": "看哈那展开，再看乌尼怎样连接墙头与顶圈。",
+  "night": "灯夜",
+  "refs": "<a href=\"https://ich.unesco.org/en/RL/traditional-craftsmanship-of-the-mongol-ger-and-its-associated-customs-00872\" target=\"_blank\" rel=\"noopener\">联合国教科文组织 · 蒙古国蒙古包营造</a>　<a href=\"https://stockholm.embassy.mn/page/660\" target=\"_blank\" rel=\"noopener\">蒙古国使馆 · 五片围壁与顶圈</a>　<a href=\"https://ichcourier.unesco-ichcap.org/board.es?act=view&amp;bid=A102&amp;list_no=434&amp;mid=a10501000000\" target=\"_blank\" rel=\"noopener\">亚太非遗中心 · 搭建顺序</a>"
+}

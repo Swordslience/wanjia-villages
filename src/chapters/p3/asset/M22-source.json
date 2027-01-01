@@ -1,0 +1,45 @@
+{
+  "code": "M22",
+  "name": "Mossy Rock Formation",
+  "author": "Quixel Megascans",
+  "uid": "3acf7891-dfe0-45da-b210-813fdc3d1f77",
+  "source": "https://www.fab.com/listings/3acf7891-dfe0-45da-b210-813fdc3d1f77",
+  "date": "2026-12-30",
+  "license": "Fab Standard License",
+  "licenseURL": "https://www.fab.com/eula",
+  "options": [
+    {
+      "group": "standard",
+      "isFree": true,
+      "listingLicenseId": "c830a8b6-8a14-4cc6-92cf-6adec925fee8",
+      "name": "UEFN - Reference only",
+      "offerId": "6e8ba3eb3a7e4ebf9daed17b99c7628e",
+      "priceInfo": null,
+      "slug": "uefn-reference-only",
+      "uid": "eec3bdd5-ba7a-45a8-b15d-67462b9630f8"
+    },
+    {
+      "group": "standard",
+      "isFree": true,
+      "listingLicenseId": "d20b0ab2-a331-4aa6-b9f5-d2418bb1adad",
+      "name": "Personal",
+      "offerId": "6cc398bbda3f4279bbb2a0a1b579796a",
+      "priceInfo": null,
+      "slug": "personal",
+      "uid": "eec3bdd5-ba7a-45a8-b15d-67462b9630f6"
+    },
+    {
+      "group": "standard",
+      "isFree": true,
+      "listingLicenseId": "5c2cc81f-1a64-4976-ab2b-d82897a3837b",
+      "name": "Professional",
+      "offerId": "0c1469782f71460a9701913d4045f053",
+      "priceInfo": null,
+      "slug": "professional",
+      "uid": "eec3bdd5-ba7a-45a8-b15d-67462b9630f9"
+    }
+  ],
+  "sourceFile": "mossy_rock_formation_plfhy_ue_high.zip",
+  "size": 96795804,
+  "sha256": "6D3E1974103BEABE9D5D571FE8913E00975BD40A13528D3D1AD5A4C5FE08DCCE"
+}

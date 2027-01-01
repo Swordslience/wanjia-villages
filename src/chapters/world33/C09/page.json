@@ -1,0 +1,18 @@
+{
+  "name": "叙利亚蜂窝泥屋",
+  "region": "叙利亚北部 · 阿勒颇近郊　·　第 31 站",
+  "lab": "逐层砌筑",
+  "heading": "一层砖只挪一点，怎样合成屋顶？",
+  "note": "参照萨菲拉一带高穹顶住宅。层数、进深和尺寸按教学需要设计，院内另两座附屋展示外形。",
+  "about": "先看方墙的四角，再抬头看泥穹。揭去外抹层，拖动砌筑进度，观察上一圈砖还有多少压在下层。",
+  "route": "从院中经白边门进入，穿过铺席，在后墙边回望门口。",
+  "compare": "剖看穹顶",
+  "models": [
+    "M01"
+  ],
+  "materials": [],
+  "packs": [],
+  "night": "灯夜",
+  "refs": "<a href=\"https://www.cambridge.org/core/journals/antiquity/article/abs/beehive-villages-of-north-syria/1DE94C91C287249992E448550049E162\" target=\"_blank\" rel=\"noopener\">北叙利亚蜂窝村 · Antiquity</a>　<a href=\"https://ojs.2you.it/index.php/ardeth/article/download/839/257#page=6\" target=\"_blank\" rel=\"noopener\">阿勒颇近郊的砌筑口述 · Al Asali 与 Shahin</a>　<a href=\"https://s3.eu-west-1.amazonaws.com/sheltercluster.org/public/docs/18433_Syria_Shelter_response_profile.pdf#page=43\" target=\"_blank\" rel=\"noopener\">叙利亚住房调查 · 高穹顶与转角</a>",
+  "intro": "一层砖只挪一点，怎样合成屋顶？"
+}

@@ -1,0 +1,56 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>万家灯火 · 因纽特雪屋</title><style>/*style*/</style></head>
+<body><div id="stage"></div><div id="veil"></div><div id="shade"></div><div id="pins" hidden></div>
+<div id="overlay"><div id="floorTags" hidden></div><div id="floorBadge" class="glass"></div>
+<header><div class="logo"><b>万家<br>灯火</b><div>因纽特雪屋<small>加拿大北极地区　·　冬季住所</small></div></div>
+<div class="controls"><div id="hours" class="glass"><button id="sun0">晨光</button><button id="sun1">夕照</button><button id="sun2">冬夜</button></div>
+<button id="labels" class="glass">标注</button><button id="study" class="glass">课堂探究</button>
+<button id="helpBtn" title="使用说明" aria-label="使用说明" class="glass icon">?</button>
+<button id="full" class="glass icon" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3H9 M15 3H21V9 M21 15V21H15 M9 21H3V15"/></svg></button>
+<button id="clean" class="glass icon" title="隐藏界面 H" aria-label="隐藏界面"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -2 22 12Q12 26 2 12M4 3L20 21"/><circle cx="12" cy="12" r="3.5"/></svg></button></div></header><button class="glass" id="coverSwitch"></button>
+<aside id="caption"><small id="count"></small><h1 id="title"></h1><p id="hint"></p></aside>
+<footer><nav class="glass" id="views" aria-label="观察位置"></nav><div id="modes"><button id="guide" class="glass">随行导览</button>
+<button class="glass" id="reverse">回身</button><button class="glass" id="walk">步行漫游</button><button class="amber" id="lab">雪屋工坊</button></div></footer>
+<div id="walkGuide">左手推杆行走　·　右手拖动画面转头</div>
+<div id="drive">
+ <div id="pad" role="group" aria-label="行走摇杆，上前下后，左右横移或转向">
+ <div id="rimGlow"></div>
+ <svg viewBox="0 0 160 160" fill="none" aria-hidden="true">
+ <circle cx="80" cy="80" r="73" stroke="#f3d8a6" stroke-opacity=".4" stroke-dasharray="1 6.16" stroke-width="4"/>
+ <circle cx="80" cy="80" r="48" stroke="#fff6d7" stroke-opacity=".34"/>
+ <path d="M70 24L80 15 90 24M70 136L80 145 90 136M24 70L15 80 24 90M136 70L145 80 136 90" stroke="#ffedce" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+ </svg><div id="thumb"></div></div>
+ <button id="turnType" title="切换左右横移或左右转向" aria-pressed="false">↔ 左右横移</button>
+</div>
+
+<section hidden id="labPanel">
+<div class="row"><h2>雪块怎样合成一座屋？</h2><button class="close" id="back" aria-label="返回雪屋">×</button></div>
+<div class="options" id="methods"><button id="build">看建造</button><button id="section">纵向剖开</button><button id="piece">取出一块</button></div>
+<div id="report"><small id="pair"></small><p id="explain"></p></div>
+<div id="builder">
+<label><input aria-label="建造进度" id="progressBar" type="range" min="0" max="84" step=".01" value="0"><small id="pct"></small></label>
+<div id="steps"></div>
+<div id="playback" class="row"><button id="prev" aria-label="退一步">−1</button><button id="play" class="amber">播放建造</button><button id="next" aria-label="进一步">+1</button><button id="restart">重来</button></div>
+</div>
+<div id="cutTool" hidden>
+<div class="options"><button id="dims">尺寸标注</button><button id="cross">平视</button><button id="over">俯视</button></div>
+<button id="canopyLab"></button></div>
+<div id="pieceTool" hidden>
+<label>块号<input id="number" type="range" min="1" max="72" value="1"><small id="blockRead"></small></label>
+<div class="options"><button id="slope">起坡</button><button id="vent">气孔</button><button id="key">封顶</button><button id="fit">合回</button></div>
+</div>
+<p class="note" id="labNote"></p>
+</section>
+<section id="lesson" hidden><div class="row"><h2>雪地里，哪里更暖和？</h2><button class="close" aria-label="关闭">×</button></div>
+<p>先沿入口下行，再回身看门。用手比一比，卧台和门洞哪个高？</p>
+<div id="cards"></div><button class="amber" id="tryLab">剖开看高差</button></section>
+<section id="help" hidden><div class="row"><h2>走进因纽特雪屋</h2><button class="close" aria-label="关闭">×</button></div>
+<p>取材于加拿大雷索卢特 1993 年的一座实验雪屋。这里展示的是因纽特人过去使用的一种冬季住所，各地、各时期的居住方式都有差异。</p>
+<p>随行导览会从屋外进入卧台，拖动画面可接管。漫游从雪沟出发，直走会自动俯身穿过低门。左手推摇杆，右手转头。点「回身」可循原路返回。</p>
+<p>拖动环看，双击选中心，滚轮或双指缩放。数字 1–9、0 切换视点。WASD 或方向键移动，Shift 加速，F 漫游，L 标注，H 隐藏，空格复位，Esc 返回。</p>
+<p>大雪屋的直径、高度、门坑、卧台、斜坡和块数参照实测。墙面曲线、块缝、气孔方位、器物和周边雪原为教学推演。原图门外是敞沟，短拱廊为附加示意。昼夜光照用于观察空间，不表示室温或太阳实测轨迹。</p>
+<p class="note">联网查阅　<a href="https://journalhosting.ucalgary.ca/index.php/arctic/article/download/64263/48198#page=3" target="_blank" rel="noopener">实测剖面图</a>　<a href="https://www.nfb.ca/film/how_to_build_an_igloo_it/" target="_blank" rel="noopener">历史影像</a>　<a href="https://dchp.arts.ubc.ca/entries/qulliq" target="_blank" rel="noopener">石灯</a>　<a href="https://www.gov.nu.ca/sites/default/files/documents/2025-07/Making-a-Qamutiik-InuktitutEnglish.pdf" target="_blank" rel="noopener">雪橇</a></p>
+<button id="canopy"></button><button id="motion">暂停风雪和灯焰</button></section></div>
+<button class="glass" id="restore" title="显示界面 H" aria-label="显示界面">◫</button>
+<div id="intro"><div><small>万　家　灯　火</small><h2>因纽特雪屋</h2><p id="progress">正在垒筑雪块…</p></div></div>
+<script>window.addEventListener('error',e=>{document.getElementById('progress').textContent='未能启动，请在支持 WebGL 2 的 Chrome 或 Edge 中打开。 '+e.message})</script>
+<script>/*engine*/</script></body></html>

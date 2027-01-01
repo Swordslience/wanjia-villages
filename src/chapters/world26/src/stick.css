@@ -1,0 +1,19 @@
+
+#drive{position:absolute;left:max(24px,env(safe-area-inset-left),3.2vw);bottom:max(25px,env(safe-area-inset-bottom),3.6vh);display:none;align-items:center;flex-direction:column;gap:12px;touch-action:none;user-select:none;-webkit-user-select:none}
+.walking #drive{display:flex}
+#overlay #pad{position:relative;display:block;pointer-events:auto;width:clamp(152px,min(22vh,17vw),222px);aspect-ratio:1;touch-action:none;border-radius:50%;background:radial-gradient(closest-side,#1822265c 10%,#11222292 60%,#0e181acf 100%);box-shadow:0 6px 25px #1116,inset 0 0 0 1px #f5deac85,inset 0 0 0 7px #17292350;backdrop-filter:blur(3px);cursor:grab;overscroll-behavior:contain}
+#pad>*{pointer-events:none}
+#pad svg,#rimGlow{position:absolute;inset:0;width:100%;height:100%}
+#pad.down{cursor:grabbing}
+#thumb{position:absolute;width:35%;height:35%;left:32.5%;top:32.5%;border-radius:50%;box-shadow:0 3px 12px #141610bb,inset 0 0 0 1px #ffe3a9,inset 0 0 0 6px #fff2bf30;transition:transform .125s cubic-bezier(.16,.9,.45,1);background:linear-gradient(155deg,#fae2ab,#cb9356);display:grid;place-items:center}
+#thumb:before{content:"";width:21%;height:21%;border-radius:50%;background:#59422a9e;box-shadow:0 1px #fff7}
+#pad.down #thumb{transition:none;background:#ffe0a3}
+#rimGlow{border-radius:50%;opacity:0;background:conic-gradient(from -30deg,#fff0,#ffcb6866 30deg,#fff0 60deg)}
+#turnType{background:#0b1e21ce;min-width:130px;min-height:40px;border:1px solid #f3d19877;border-radius:24px;font-size:14px;touch-action:manipulation;color:#ffe1ab;letter-spacing:.04em;padding:6px 14px}
+#turnType[aria-pressed=true]{background:#e4bf81;color:#29241f}
+.walking #walkGuide{pointer-events:none;font-size:clamp(14px,1vw,19px);background:#101c1eb8;border-radius:21px;padding:7px 17px;bottom:3.8vh}
+.walking #walk{padding:11px 18px;font-size:16px}
+@media(max-width:920px){.walking #walkGuide{display:none}}
+@media(max-height:570px){#overlay #pad{width:clamp(116px,32vh,157px)}#drive{left:18px;bottom:13px;gap:6px}#turnType{min-height:34px;font-size:13px}}
+@media(max-width:550px){#drive{left:19px;bottom:21px}#overlay #pad{width:137px}.walking #walk{font-size:14px;padding:8px 10px}}
+

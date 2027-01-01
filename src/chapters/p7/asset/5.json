@@ -1,0 +1,19 @@
+{
+  "id": 5,
+  "name": "ch_05_huizhou_carving.glb",
+  "sourceBytes": 49560548,
+  "sourceSha256": "60245d4e1b0de7c73c30b1c5006faf279fa0fde77347d9727d4704608dd8b1e6",
+  "trianglesBefore": 4996680,
+  "triangles": 209992,
+  "vertices": 117816,
+  "errorLimit": 0.0005,
+  "meshoptError": 0.00016991153825074434,
+  "geometryBytes": 1349586,
+  "textureBytes": [
+    597086,
+    55338,
+    580386
+  ],
+  "bytes": 2584672,
+  "sha256": "439238aa2ac41b8ca29de366bcfabcc86c464aaf5cf0cf05ce3d063d3766ea3f"
+}

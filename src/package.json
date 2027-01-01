@@ -1,0 +1,19 @@
+{
+  "name": "courtyard",
+  "version": "2.0.0",
+  "description": "万家灯火 37 站精修版",
+  "scripts": {
+    "build": "python rebuild.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "^0.25.4",
+    "meshoptimizer": "^0.25.0",
+    "sharp": "^0.34.3",
+    "three": "^0.170.0"
+  },
+  "private": true
+}

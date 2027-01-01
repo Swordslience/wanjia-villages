@@ -1,0 +1,36 @@
+{
+  "id": "M23",
+  "triangles": 10234,
+  "images": [
+    {
+      "name": "base",
+      "side": 1024,
+      "bytes": 167326
+    },
+    {
+      "name": "normal",
+      "side": 1024,
+      "bytes": 167962
+    },
+    {
+      "name": "orm",
+      "side": 512,
+      "bytes": 9144
+    }
+  ],
+  "variants": [
+    {
+      "name": "pkxu2_LOD0_TIER1_000",
+      "dimensions": [
+        0.79,
+        0.5628,
+        0.8362
+      ],
+      "triangles": 10234,
+      "splitEdges": 440,
+      "vertexNormals": true
+    }
+  ],
+  "bytes": 428324,
+  "sha256": "ab0252216785daa9538828577949748baaecb32cea9734c172a44d484ff45a1d"
+}

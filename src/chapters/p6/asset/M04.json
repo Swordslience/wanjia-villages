@@ -1,0 +1,86 @@
+{
+  "id": "M04",
+  "triangles": 14786,
+  "images": [
+    {
+      "name": "base",
+      "side": 1024,
+      "bytes": 154432
+    },
+    {
+      "name": "normal",
+      "side": 1024,
+      "bytes": 86552
+    }
+  ],
+  "variants": [
+    {
+      "name": "SM_tdcrdbur_VarA",
+      "dimensions": [
+        0.8173,
+        1.3288,
+        1.0649
+      ],
+      "triangles": 6048,
+      "splitEdges": 6442,
+      "vertexNormals": false
+    },
+    {
+      "name": "SM_tdcrdbur_VarB",
+      "dimensions": [
+        0.8682,
+        1.1778,
+        0.8004
+      ],
+      "triangles": 2880,
+      "splitEdges": 3078,
+      "vertexNormals": false
+    },
+    {
+      "name": "SM_tdcrdbur_VarC",
+      "dimensions": [
+        0.8844,
+        1.3026,
+        0.5832
+      ],
+      "triangles": 3508,
+      "splitEdges": 3766,
+      "vertexNormals": false
+    },
+    {
+      "name": "SM_tdcrdbur_VarD",
+      "dimensions": [
+        0.5018,
+        1.1242,
+        0.4684
+      ],
+      "triangles": 1380,
+      "splitEdges": 1492,
+      "vertexNormals": false
+    },
+    {
+      "name": "SM_tdcrdbur_VarE",
+      "dimensions": [
+        0.3629,
+        0.6662,
+        0.3508
+      ],
+      "triangles": 488,
+      "splitEdges": 522,
+      "vertexNormals": false
+    },
+    {
+      "name": "SM_tdcrdbur_VarF",
+      "dimensions": [
+        0.3449,
+        0.0224,
+        0.3024
+      ],
+      "triangles": 482,
+      "splitEdges": 562,
+      "vertexNormals": false
+    }
+  ],
+  "bytes": 425720,
+  "sha256": "4745be58a6ad75e3baa2420568478ed7cf91d150f274646a32fa4cba9dbbf648"
+}

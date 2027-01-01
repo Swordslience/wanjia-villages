@@ -1,0 +1,22 @@
+{
+  "name": "托拉查传统家屋",
+  "region": "印尼 · 南苏拉威西　·　第 35 站",
+  "lab": "拆看家屋",
+  "heading": "架空的家屋怎样托起两端高翘的屋顶？",
+  "note": "以托拉查通孔南为原型，入口取北山面偏西的形式。对面粮仓仅示外观，雕纹为教学绘制。",
+  "about": "家屋与粮仓相向布置。辨认高挑的脊端、竹排屋面与柱梁。",
+  "route": "沿前梯登高，穿过前、中、后三段，回看粮仓。",
+  "compare": "纵剖家屋",
+  "materials": [
+    "leafy_grass",
+    "forest_floor"
+  ],
+  "models": [
+    "M01",
+    "M06"
+  ],
+  "packs": [],
+  "intro": "家屋与粮仓相向布置。辨认高挑的脊端、竹排屋面与柱梁。",
+  "night": "灯夜",
+  "refs": "<a href=\"https://repositori.kemendikdasmen.go.id/27898/1/ARSITEKTUR%20TRADISIONAL%20DAERAH%20SULAWESI%20SELATAN.pdf#page=103\" target=\"_blank\" rel=\"noopener\">印尼教育文化部门 · 南苏拉威西传统建筑</a>　<a href=\"https://toraja.info/en/attractions/tradition-and-culture/tongkonan-toraja-traditional-house/\" target=\"_blank\" rel=\"noopener\">托拉查 · 竹屋面和架柱</a>　<a href=\"https://www.nara.accu.or.jp/img/thematictraining/2011.pdf#page=65\" target=\"_blank\" rel=\"noopener\">亚太文化中心 · 对面粮仓</a>"
+}

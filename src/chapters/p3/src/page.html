@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>万家灯火 · 湘西吊脚楼</title><style>/*style*/</style></head>
+<body><div id="stage"></div><div id="veil"></div><div id="shade"></div><div id="pins" hidden></div>
+<div id="overlay">
+<header><div class="logo"><b>万家<br>灯火</b><div>湘西吊脚楼<small>永顺转角楼类型　·　河街组合示意</small></div></div>
+<div class="controls"><div id="hours" class="glass"><button id="sun0">晨光</button><button id="sun1">夕照</button><button id="sun2">掌灯</button></div>
+<button id="labels" class="glass">标注</button><button id="study" class="glass">课堂探究</button>
+<button id="helpBtn" title="使用说明" aria-label="使用说明" class="glass icon">?</button>
+<button id="full" class="glass icon" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3H9 M15 3H21V9 M21 15V21H15 M9 21H3V15"/></svg></button>
+<button id="clean" class="glass icon" title="隐藏界面 H" aria-label="隐藏界面"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -2 22 12Q12 26 2 12M4 3L20 21"/><circle cx="12" cy="12" r="3.5"/></svg></button></div></header>
+<aside id="caption"><small id="count"></small><h1 id="title"></h1><p id="hint"></p></aside>
+<footer><nav class="glass" id="views" aria-label="观察位置"></nav><div id="modes"><button id="guide" class="glass">随行导览</button>
+<button class="glass" id="walk">步行漫游</button><button class="amber" id="lab">地形剖解</button></div></footer>
+<div id="walkGuide">左手推杆行走　·　右手拖动画面转头</div>
+<div id="drive">
+ <div id="pad" role="group" aria-label="行走摇杆，上前下后，左右横移或转向">
+ <div id="rimGlow"></div>
+ <svg viewBox="0 0 160 160" fill="none" aria-hidden="true">
+ <circle cx="80" cy="80" r="73" stroke="#f3d8a6" stroke-opacity=".4" stroke-dasharray="1 6.16" stroke-width="4"/>
+ <circle cx="80" cy="80" r="48" stroke="#fff6d7" stroke-opacity=".34"/>
+ <path d="M70 24L80 15 90 24M70 136L80 145 90 136M24 70L15 80 24 90M136 70L145 80 136 90" stroke="#ffedce" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+ </svg><div id="thumb"></div></div>
+ <button id="turnType" title="切换左右横移或左右转向" aria-pressed="false">↔ 左右横移</button>
+</div>
+
+<section hidden id="labPanel">
+<div class="row"><h2>同一座楼，三种地形</h2><button class="close" id="back" aria-label="返回山寨">×</button></div>
+<div class="options" id="landButtons"><button id="flat">平地</button><button id="slope">山坡</button><button id="valley">湿谷</button></div>
+<p id="hypothesis"></p>
+<div class="numbers"><small id="pair"></small><div class="row"><span id="nearText"></span><b id="nearValue"></b><i></i><span id="farText"></span><b id="farValue"></b></div></div>
+<div class="options" id="cuts"><button id="all">全屋</button><button id="long">纵剖</button><button id="cross">横剖</button></div>
+<label>移开坡土<input id="soil" type="range" min="0" max="100" value="0"><small id="soilRead"></small></label>
+<label>木构拆解<input id="lift" type="range" min="0" max="100" value="0"><small id="liftRead"></small></label>
+<p class="note">数值来自教学模型，包含柱础和梁板。移土时保留原地面标高，分层时读数仍按合拢状态计。</p>
+<div class="row"><button id="resetLab">复位</button><button class="amber" id="exitLab">返回山寨</button></div>
+</section>
+<section id="lesson" hidden><div class="row"><h2>一条廊，两种高度</h2><button class="close" aria-label="关闭">×</button></div>
+<p>先看现场，再点开问题核对你的判断。</p>
+<div id="cards"></div><button class="amber" id="tryLab">去做地形对照</button></section>
+<section id="help" hidden><div class="row"><h2>沿河入寨</h2><button class="close" aria-label="关闭">×</button></div>
+<p>随行导览约 43 秒，拖动画面可随时接管视角。拖动环看，滚轮或双指缩放，右键或双指平移。双击可见的建筑重新取景。底栏可直接跳到任一观察点。</p>
+<p>点「步行漫游」进入主屋路线。左下摇杆轻推慢行，松手停步。另一指拖动画面转头。点「左右横移」切成单手转向，可以斜推着走弯路。</p>
+<p>从背坡走进堂屋，出门后左转，沿木廊走到尽头。反向可走到青石阶，下至河埠。邻屋、阁层和侧房仅供外观观察。</p>
+<p>数字 1–9 切换视点，WASD 或方向键移动，Shift 快走，F 切换步行，L 标注，H 隐藏界面，空格复位，Esc 返回。</p>
+<p class="note">选取永顺土家族单吊式转角楼作类型示意。河街取景参照提供的湘西滨水照片，山水、建筑尺寸和陈设为教学设计。未对应双凤村某一户实测住宅。</p>
+<p class="note">参考资料（联网查看）　<a href="https://www.ihchina.cn/art/detail/id/14733.html" target="_blank" rel="noopener">中国非遗网</a>　<a href="https://whhlyt.hunan.gov.cn/whhlyt/news/mtjj/202407/t20240704_33346895.html" target="_blank" rel="noopener">湖南省文旅厅</a>　<a href="https://www.hunantoday.cn/news/xhn/202507/29899447.html" target="_blank" rel="noopener">新湖南</a></p>
+<button id="motion">暂停船与风</button></section></div>
+<button class="glass" id="restore" title="显示界面 H" aria-label="显示界面">◫</button>
+<div id="intro"><div><small>万　家　灯　火</small><h2>湘西吊脚楼</h2><p id="progress">正在铺设沿河木廊…</p></div></div>
+<script>window.addEventListener('error',e=>{document.getElementById('progress').textContent='未能启动，请在支持 WebGL 2 的 Chrome 或 Edge 中打开。 '+e.message})</script>
+<script>/*engine*/</script></body></html>
+

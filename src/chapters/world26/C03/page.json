@@ -1,0 +1,23 @@
+{
+  "name": "白川乡荻町合掌造",
+  "region": "日本 · 岐阜县　·　第 25 站",
+  "lab": "拆合掌架",
+  "heading": "厚茅坡下，怎样多出两层工作间？",
+  "note": "以荻町和田家为观察参照。开间、两段梯和蚕具布置作了教学简化，未照搬实宅平面。",
+  "about": "看檐下细做的柱梁，再沿梯走近斜撑。在阁层观察山墙开窗和成排的蚕箔。",
+  "route": "从长边入口进屋，靠左看围炉。向右绕到第一段梯脚，登上两层阁楼。",
+  "intro": "合掌的两根斜木，在哪里分开又在哪里相遇？",
+  "compare": "看阁层剖面",
+  "models": [
+    "M01",
+    "M06"
+  ],
+  "materials": [
+    "bj_flagstone",
+    "thatch_roof",
+    "leafy_grass"
+  ],
+  "packs": [],
+  "night": "灯夜",
+  "refs": "<a href=\"https://www.vill.shirakawa.lg.jp/1231.htm\" target=\"_blank\" rel=\"noopener\">白川村 · 合掌造与养蚕</a>　<a href=\"https://shirakawa-go.gr.jp/active/13/\" target=\"_blank\" rel=\"noopener\">荻町 · 和田家</a>　<a href=\"https://whc-shirakawa-goandgokayama.jp/learn/structure/\" target=\"_blank\" rel=\"noopener\">世界遗产中心 · 构架</a>　<a href=\"https://whc-shirakawa-goandgokayama.jp/to_shirakawa/roofing/technology/\" target=\"_blank\" rel=\"noopener\">屋面工艺</a>"
+}

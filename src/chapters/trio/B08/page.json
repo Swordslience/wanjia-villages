@@ -1,0 +1,19 @@
+{
+  "name": "北美平原圆锥帐篷",
+  "region": "拉科塔　·　第 11 站",
+  "lab": "帐篷剖解",
+  "heading": "三根杆怎样撑起一个家？",
+  "note": "以 19 世纪拉科塔皮帐为参照，支杆数量、缝线与陈设为示意。",
+  "about": "以 19 世纪北美大平原的拉科塔家庭皮帐为例。门朝东，偏斜的杆架上包覆缝合的野牛皮。皮面采用素色，尺寸与收纳动作为教学推演。",
+  "route": "从草径走近帐门，经过低门时视线自动降低。进门后绕开火塘。剖解时可移开蒙皮，也可以调节烟耳。",
+  "intro": "先数一数最先架起的杆，再想想哪种构件决定了收好后最长的一件有多长。",
+  "compare": "试着收起居所",
+  "models": [
+    "M01"
+  ],
+  "materials": [
+    "withered_grass"
+  ],
+  "night": "火光",
+  "refs": "<a href=\"https://history.sd.gov/museum/docs/DakotaNakotaLakota.pdf#page=12\" target=\"_blank\" rel=\"noopener\">南达科他州历史博物馆</a>　<a href=\"https://plainshumanities.unl.edu/encyclopedia/doc/egp.arc.048.html\" target=\"_blank\" rel=\"noopener\">大平原百科</a>"
+}

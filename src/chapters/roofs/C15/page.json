@@ -1,0 +1,21 @@
+{
+  "name": "福建平潭石厝",
+  "region": "君山后村　·　第 20 站",
+  "lab": "拆压石瓦顶",
+  "heading": "石头怎样压在弧瓦上？",
+  "note": "据君山后村传统石厝作类型示意。低檐、小窗、压瓦石与山墙可对读，石块的数量和排布为教学取值。",
+  "about": "看花岗岩长条石如何围合房间。再到坡顶，看密布的碎石、弧瓦和短檐。",
+  "route": "沿石板路入门，绕过打开的门扇。向左看木床和石窗，向右看桌案和灶台。",
+  "intro": "同一种石材，一处砌在墙里，一处散压在瓦上。两处怎样分工？",
+  "compare": "沿山墙剖切",
+  "models": [
+    "M01"
+  ],
+  "materials": [
+    "bj_grey_tile",
+    "bj_flagstone"
+  ],
+  "packs": [],
+  "night": "灯夜",
+  "refs": "<a href=\"https://www.cafa.edu.cn/st/2019/90119929.htm\" target=\"_blank\" rel=\"noopener\">中央美院 · 平潭测绘</a>　<a href=\"https://fjptq.wenming.cn/tp/202204/t20220406_7556992.shtml\" target=\"_blank\" rel=\"noopener\">平潭文明网 · 君山后压瓦</a>　<a href=\"https://news.ifeng.com/c/7foRtXqVS9r\" target=\"_blank\" rel=\"noopener\">君山后村 · 山墙现场</a>　<a href=\"https://news.fznews.com.cn/dsxw/20260813/y623k72oh4.shtml\" target=\"_blank\" rel=\"noopener\">福州新闻网 · 石厝</a>"
+}

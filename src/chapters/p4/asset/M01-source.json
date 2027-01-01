@@ -1,0 +1,35 @@
+{
+  "code": "M01",
+  "name": "Grass Clumps",
+  "author": "Quixel Megascans",
+  "uid": "d22b2fc3-9389-4d39-894c-5369a7e49ddf",
+  "source": "https://www.fab.com/listings/d22b2fc3-9389-4d39-894c-5369a7e49ddf",
+  "date": "2026-12-30",
+  "license": "Fab Standard License",
+  "licenseURL": "https://www.fab.com/eula",
+  "options": [
+    {
+      "group": "standard",
+      "isFree": true,
+      "listingLicenseId": "913c8eb6-9920-4e41-8d21-4132a563f78f",
+      "name": "Personal",
+      "offerId": "2b2caf9dcce24838b3c0c8ec00b2363b",
+      "priceInfo": null,
+      "slug": "personal",
+      "uid": "eec3bdd5-ba7a-45a8-b15d-67462b9630f6"
+    },
+    {
+      "group": "standard",
+      "isFree": true,
+      "listingLicenseId": "abce19ac-b945-47eb-88ad-77074139083a",
+      "name": "Professional",
+      "offerId": "d8c7ffcb8c854b888fbe61590f69e914",
+      "priceInfo": null,
+      "slug": "professional",
+      "uid": "eec3bdd5-ba7a-45a8-b15d-67462b9630f9"
+    }
+  ],
+  "sourceFile": "grass_clumps_rbdoo_ue_high.zip",
+  "size": 46105393,
+  "sha256": "11C0B86C3FC8D18C89BB805D3CE848683195B969A1B5EF41B8D2ACE14A6D2758"
+}

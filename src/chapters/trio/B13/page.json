@@ -1,0 +1,22 @@
+{
+  "name": "艾希比尔史前村落",
+  "region": "德国费德尔湖　·　第 13 站",
+  "lab": "房址对读",
+  "heading": "从木地板到屋脊，证据在哪里？",
+  "note": "以艾希比尔一座约 10.5 × 6.5 米的两室房址为例。图示综合不同记录，屋顶与陈设为推演。",
+  "about": "德国西南部费德尔湖畔，公元前第五千纪末。空间关系取自艾希比尔发掘图。主屋外廓约 10.5 × 6.5 米。屋盖、层高与家具依据研究复原示意，邻屋仅作环境。村址图按历史总图近似转绘，不能据此把全部房址断定为同时使用。",
+  "route": "从前场木铺面进窄端门，右手边是拱顶炉和小火床。穿过内门进后室。打开「房址对读」，可在木构遗迹示意、复原结构和全村图上切换。",
+  "intro": "先辨认地板铺向和两道门。再看屋檐和屋脊，想一想哪些高度需要根据构件推测。",
+  "compare": "在村址图中找主屋",
+  "materials": [
+    "leafy_grass",
+    "thatch_roof"
+  ],
+  "models": [
+    "M01",
+    "M23",
+    "reed_clump"
+  ],
+  "night": "火光",
+  "refs": "<a href=\"https://www.karawane.de/wp-content/uploads/2018/05/1963_-_Heft_1_-_Archaeologen_und_ihre_Arbeit.PDF#page=29\" target=\"_blank\" rel=\"noopener\">发掘总图及房址图</a>　<a href=\"https://www.federsee-schussen.de/de/kultur-freizeit/federseemuseum-und-steinzeitdorf-bad-buchau\" target=\"_blank\" rel=\"noopener\">费德尔湖博物馆</a>"
+}

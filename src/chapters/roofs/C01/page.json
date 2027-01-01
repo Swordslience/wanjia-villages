@@ -1,0 +1,22 @@
+{
+  "name": "海南黎族船型屋",
+  "region": "东方 · 白查村　·　第 18 站",
+  "lab": "拆船形顶",
+  "heading": "茅草怎样从屋脊一直铺到墙边？",
+  "note": "以白查村的落地式船型屋为原型。柱数与两端开门有调查依据，尺寸、绑法细节和陈设为教学推演。",
+  "about": "保留白查村调查所说的前后两节、三根中柱和六根侧柱。草拱贴近地面，红泥墙围起屋身。",
+  "route": "从端门进，偏右绕过中柱，左手边是三石灶。向后走可从另一端离开。门下自动降低视线。",
+  "intro": "从屋外看像一艘倒扣的船。屋里哪几根柱子最高？",
+  "compare": "沿屋身切开看",
+  "models": [
+    "M01",
+    "M06"
+  ],
+  "materials": [
+    "thatch_roof",
+    "forest_floor"
+  ],
+  "packs": [],
+  "night": "炉火",
+  "refs": "<a href=\"https://www.cnmuseum.com/cn/category/2509/0287-1.htm\" target=\"_blank\" rel=\"noopener\">中国民族博物馆 · 白查村调查</a>　<a href=\"https://hi.people.com.cn/people/n2/2025/0906/c231194-41343493.html\" target=\"_blank\" rel=\"noopener\">人民日报 · 营造与三石灶</a>"
+}
