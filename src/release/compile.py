@@ -18,10 +18,12 @@ def run():
  desk()
  js=(R/'sound.js').read_text('utf8')
  css=(R/'sound.css').read_text('utf8')
+ gatejs=(R/'gate.js').read_text('utf8')
+ gatecss=(R/'gate.css').read_text('utf8')
  for s in C['stations']:
   x={k:s[k] for k in ['id','num','views','level','times','transition','layers','bgm']}
   f=out/s['id']/'index.html';t=f.read_text('utf8').split('<!--WJ-SOUND-->')[0]
-  code='<style>'+css+'</style><script>'+js.replace('/*STATION*/null',dump(x))+'</script>'
+  code='<style>'+css+gatecss+'</style><script>'+gatejs+'</script><script>'+js.replace('/*STATION*/null',dump(x))+'</script>'
   if '</body>' in t:t=t.rsplit('</body>',1)[0]
   put(f,t+'<!--WJ-SOUND-->'+code+'</body></html>')
 if __name__=='__main__':

@@ -32,3 +32,6 @@
  header .actions #wjSound{width:30px;padding-inline:4px}
 }
 @media(max-width:360px){header .controls #wjTier{font-size:11px;padding-inline:4px} header .controls #hours button{font-size:12px;padding-inline:4px}}
+#wjSoundHint{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:1450;max-width:calc(100vw - 32px);padding:9px 16px;border:1px solid #f6e3bd55;border-radius:999px;background:#1b1b17ed;color:#ffefd2;font:13px/1.5 "Microsoft YaHei",sans-serif;box-shadow:0 8px 28px #0006;pointer-events:none;text-align:center;box-sizing:border-box}
+#wjSoundHint[hidden]{display:none!important}
+@media(max-width:640px){#wjSoundHint{bottom:max(14px,env(safe-area-inset-bottom));font-size:12px;padding:8px 12px}}

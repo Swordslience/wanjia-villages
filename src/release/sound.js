@@ -12,16 +12,33 @@
   button.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="mixIcon"/></svg>'
   if(tier)tier.after(button);else host.append(button)
   panel.id='wjMix';panel.setAttribute('role','region');panel.hidden=true;panel.setAttribute('aria-label','声音设置')
-  const track=(key,label,val)=>'<div class="mixtrack"><label><input type="checkbox" id="mix'+key+'">'+label+'</label><input type="range" aria-label="'+label+'音量" min="0" max="100" value="'+val+'" id="vol'+key+'"><output id="out'+key+'">'+val+'%</output></div>'
+  const track=(key,label,val)=>'<div class="mixtrack"><label><input type="checkbox" id="mix'+key+'"'+(key==='Env'?' checked':'')+'>'+label+'</label><input type="range" aria-label="'+label+'音量" min="0" max="100" value="'+val+'" id="vol'+key+'"><output id="out'+key+'">'+val+'%</output></div>'
   panel.innerHTML='<div class="mixrow"><strong>场景声音</strong><button id="mixClose" aria-label="关闭设置">×</button></div>'+track('Env','环境声',70)+track('Bgm','背景音乐',45)+'<div class="mixrow"><select aria-label="听音位置" id="mixSpace"><option value="auto">跟随机位</option><option value="indoor">固定室内</option><option value="outdoor">固定室外</option></select><button id="mixStop">全部静音</button></div><span id="mixState" role="status"></span>'
   document.body.append(panel)
   const env=$('mixEnv'),bgm=$('mixBgm'),space=$('mixSpace'),status=$('mixState')
   const voices=new Map(),pending=new Map(),failed=new Set()
-  let ctx=null,bus=null,clock=0,signature='',lastSpace='',lastHour='',desired=new Map(),serial=Promise.resolve()
+  let ctx=null,bus=null,clock=0,signature='',lastSpace='',lastHour='',desired=new Map(),serial=Promise.resolve(),hintEl=null,autoTimer=0
   const active=()=>env.checked||bgm.checked
   function icon(){
-   button.dataset.on=active()?'1':'0';button.title=active()?'声音已开启 · 调整音量或静音':'声音设置 · 当前静音'
-   $('mixIcon').setAttribute('d',active()?'M16 9q3 3 0 6M19 6q6 6 0 12':'M16 10l5 5m0-5-5 5')
+   const on=active(),live=!!ctx&&ctx.state==='running'
+   button.dataset.on=on?'1':'0';button.dataset.audio=ctx?(ctx.state||''):'off'
+   button.title=on?(live?'声音已开启 · 调整音量或静音':'环境声已开启 · 点击页面任意处开始播放'):'声音设置 · 当前静音'
+   $('mixIcon').setAttribute('d',on?'M16 9q3 3 0 6M19 6q6 6 0 12':'M16 10l5 5m0-5-5 5')
+  }
+  function showHint(show){
+   if(show){
+    if(!hintEl){hintEl=document.createElement('div');hintEl.id='wjSoundHint';hintEl.setAttribute('role','status');hintEl.textContent='环境声已开启 · 点击页面任意处开始播放';document.body.append(hintEl)}
+    hintEl.hidden=false
+   }else if(hintEl)hintEl.hidden=true
+  }
+  function markRunning(){showHint(false);icon();if(ctx)failed.clear();sync(true)}
+  function resumeAudio(){
+   if(!ctx||!active())return null
+   const current=ctx
+   let p=null
+   try{p=current.resume()}catch(e){}
+   if(p&&p.then)p.then(()=>{if(current===ctx&&ctx&&ctx.state==='running')markRunning()}).catch(()=>{})
+   return p
   }
   function position(){panel.style.setProperty('--mixY',Math.max(10,Math.min(innerHeight-235,button.getBoundingClientRect().bottom+10))+'px')}
   function hide(){panel.hidden=true;button.setAttribute('aria-expanded','false')}
@@ -114,7 +131,8 @@
    lastHour=hour;lastSpace=where
    const bg=st.bgm[hour],mix=new Map()
    const spaceText=where==='indoor'?'室内':'室外'
-   status.textContent=(st.times[['day','dusk','night'].indexOf(hour)]||'')+' · '+spaceText+' · '+(!active()?'静音':failed.size?'部分素材未载入':bgm.checked&&!bg?'此时段无配乐':'随场景播放')
+   const mode=!active()?'静音':!ctx||ctx.state!=='running'?'等待点击页面开启':failed.size?'部分素材未载入':bgm.checked&&!bg?'此时段无配乐':'随场景播放'
+   status.textContent=(st.times[['day','dusk','night'].indexOf(hour)]||'')+' · '+spaceText+' · '+mode
    panel.dataset.space=where;panel.dataset.hour=hour
    if(!ctx)return
    const gain=st.level*(y?.state?.lab ? .52 : 1)
@@ -136,7 +154,7 @@
    }
   }
   function stop(immediate=false){
-   env.checked=bgm.checked=false;clearInterval(clock);desired.clear();failed.clear()
+   env.checked=bgm.checked=false;clearInterval(clock);desired.clear();failed.clear();clearTimeout(autoTimer);showHint(false)
    if(ctx){
     const ac=ctx
     for(const v of voices.values())release(v,.11)
@@ -146,7 +164,7 @@
    }
    icon();sync(true)
   }
-  function change(){
+  function change(auto=false){
    if(!active())return stop()
    if(!ctx)try{
     const AC=window.AudioContext||window.webkitAudioContext
@@ -155,15 +173,26 @@
     clock=setInterval(()=>sync(),180)
    }catch{stop();status.textContent='设备暂不支持音频播放。';return}
    const current=ctx
-   ctx.resume().catch(()=>{if(current===ctx){stop();status.textContent='未能启动，请重试。'}})
+   let p=null
+   try{p=current.resume()}catch(e){}
+   if(p&&p.then)p.then(()=>{if(current===ctx&&ctx&&ctx.state==='running')markRunning()}).catch(()=>{if(current===ctx&&!auto){stop();status.textContent='未能启动，请重试。'}})
    failed.clear();icon();sync(true)
+   clearTimeout(autoTimer);autoTimer=setTimeout(()=>{if(current===ctx&&ctx&&ctx.state!=='running'){showHint(true);icon();sync(true)}},auto?420:80)
   }
-  env.onchange=bgm.onchange=change;space.onchange=()=>sync(true)
+  env.onchange=()=>change(false);bgm.onchange=()=>change(false);space.onchange=()=>sync(true)
   for(const key of ['Env','Bgm'])$('vol'+key).oninput=e=>{$('out'+key).textContent=e.target.value+'%';sync(true)}
   $('mixStop').onclick=()=>stop()
   window.addEventListener('pagehide',()=>{hide();stop(true)})
-  document.addEventListener('visibilitychange',()=>{if(ctx)(document.hidden?ctx.suspend():ctx.resume()).catch(()=>{})})
+  document.addEventListener('visibilitychange',()=>{if(!ctx)return;if(document.hidden){ctx.suspend().catch(()=>{})}else{const current=ctx;resumeAudio();setTimeout(()=>{if(current===ctx&&ctx&&ctx.state!=='running'&&active())showHint(true)},350)}})
+  function unlock(){
+   if(!active())return
+   if(!ctx){change(true);return}
+   if(ctx.state==='running'){showHint(false);return}
+   resumeAudio()
+  }
+  ['pointerdown','touchstart','keydown'].forEach(ev=>window.addEventListener(ev,unlock,{capture:true,passive:true}))
   icon()
+  if(active())change(true)
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount()
 })()

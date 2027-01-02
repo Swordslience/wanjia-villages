@@ -1,5 +1,5 @@
-// 万家灯火 · 工程优化：画质档位（ultra=最高画质；classroom=课堂兼容档，?tier=classroom 或右上角切换）
-const WJ_TIER=(()=>{try{const q=new URLSearchParams(location.search).get('tier');if(q==='classroom'||q==='ultra'){try{localStorage.setItem('wj_tier',q)}catch(e){}return q}try{return localStorage.getItem('wj_tier')==='classroom'?'classroom':'ultra'}catch(e){return 'ultra'}}catch(e){return 'ultra'}})();
+// 万家灯火 · 工程优化：画质档位（ultra=最高画质；classroom=课堂兼容档；无 ?tier= 时安全默认课堂档，由进站选择层强制确认）
+const WJ_TIER=(()=>{try{const q=new URLSearchParams(location.search).get('tier');if(q==='classroom'||q==='ultra'){try{localStorage.setItem('wj_tier',q)}catch(e){}return q}}catch(e){}return 'classroom'})();
 const CLASSROOM=WJ_TIER==='classroom';
 try{window.WJ_TIER=WJ_TIER;window.WJ_CLASSROOM=CLASSROOM;document.documentElement.dataset.tier=WJ_TIER}catch(e){}
 // 课堂档动态分辨率：连续交互时按真实渲染帧间隔在 0.65–1.0×局部缩放，最高画质档不调用。

@@ -212,7 +212,7 @@ All three dwellings, their interactive sections and the teaching scenes were cre
 <script src="../pool/9693f558256d3bf431073b8c.js"></script>
 <script src="../pool/d110bda37f67f0b53b5a5e0e.js"></script>
 <script src="../pool/5042be09debdadfbbe8ed173.js"></script>
-<script src="../pool/91f6242c5446d0f72eb751cc.js"></script><script>(()=>{const{T:d,OrbitControls:In,GLTFLoader:Uo,MeshoptDecoder:Oo,RoundedBoxGeometry:No,mergeGeometries:hr}=window.WJ_THREE,ro=(()=>{try{const e=new URLSearchParams(location.search).get("tier");if(e==="classroom"||e==="ultra"){try{localStorage.setItem("wj_tier",e)}catch{}return e}try{return localStorage.getItem("wj_tier")==="classroom"?"classroom":"ultra"}catch{return"ultra"}}catch{return"ultra"}})(),D=ro==="classroom";try{window.WJ_TIER=ro,window.WJ_CLASSROOM=D,document.documentElement.dataset.tier=ro}catch{}function qn(e){if(!(!D||!e||e.__wjAdapt||typeof requestAnimationFrame!="function")){e.__wjAdapt=1;try{let u=function(f){try{if(document.hidden)r=0,i=l=0;else{const p=e.info.render.frame;if(p!==a){if(a>=0&&r>0&&f-r>0&&f-r<420){const h=f-r;h>46?(i++,l=0):h<24?(l++,i=Math.max(0,i-1)):(i=Math.max(0,i-1),l=Math.max(0,l-1)),i>=10&&n>.66&&f-c>1600?(n=Math.max(.65,+(n-.12).toFixed(2)),s(),i=0,l=0):l>=150&&n<.999&&f-c>3e3&&(n=Math.min(1,+(n+.06).toFixed(2)),s(),l=0)}a=p,r=f}else r=0,i=l=0}}catch{}requestAnimationFrame(u)};var t=u;let o=Math.min(1,window.devicePixelRatio||1),n=1,a=-1,r=0,i=0,l=0,c=performance.now();const s=()=>{try{e.setPixelRatio(o*n),e.domElement.dataset.wjScale=n.toFixed(2);const f=window.yard||window.p3||window.p4||window.p5||window.p6||window.p7;f&&f.renderer===e&&(f.renderNow||f.render)()}catch{}c=performance.now()};addEventListener("resize",()=>{o=Math.min(1,window.devicePixelRatio||1),n=1,e.domElement.dataset.wjScale="1.00",i=l=r=0,c=performance.now()}),requestAnimationFrame(u)}catch{}}}function Ao(e,t=1024){if(!D||!e||!e.image||e.userData.__wjCap)return e;const o=e.image,n=o.width||0,a=o.height||0;if(Math.max(n,a)<=t)return e;try{const r=t/Math.max(n,a),i=document.createElement("canvas");i.width=Math.max(1,Math.round(n*r)),i.height=Math.max(1,Math.round(a*r)),i.getContext("2d").drawImage(o,0,0,i.width,i.height),e.image=i,e.userData.__wjCap=1,e.needsUpdate=!0}catch{}return e}function Yo(e){if(!D||!e)return e;const t=new Map,o=n=>{if(!n||!n.isMeshStandardMaterial)return n;if(t.has(n))return t.get(n);const a={color:n.color.clone(),map:Ao(n.map),emissive:n.emissive.clone(),emissiveMap:Ao(n.emissiveMap),emissiveIntensity:n.emissiveIntensity,transparent:n.transparent,opacity:n.opacity,alphaTest:n.alphaTest,side:n.side,vertexColors:n.vertexColors,depthWrite:n.depthWrite,depthTest:n.depthTest,flatShading:n.flatShading},r=new d.MeshLambertMaterial(a);return a.emissiveMap&&(r.emissiveMap=a.emissiveMap),t.set(n,r),r};return e.traverse(n=>{!n.isMesh||!n.material||(n.material=Array.isArray(n.material)?n.material.map(o):o(n.material))}),e}function _o(){try{const e=document.querySelector(".actions")||document.querySelector(".controls")||document.querySelector("header");if(!e||document.getElementById("wjTier"))return;const t=document.createElement("button");t.id="wjTier",t.type="button",t.textContent=D?"\u8BFE\u5802\u6863":"\u6700\u9AD8\u753B\u8D28",t.title=D?"\u5F53\u524D\uFF1A\u8BFE\u5802\u517C\u5BB9\u6863\uFF08\u8F7B\u6750\u8D28\u3001\u4F4E\u663E\u5B58\u3001\u52A8\u6001\u5206\u8FA8\u7387\uFF09\uFF1B\u70B9\u51FB\u5207\u56DE\u6700\u9AD8\u753B\u8D28":"\u5F53\u524D\uFF1A\u6700\u9AD8\u753B\u8D28\uFF1B\u70B9\u51FB\u5207\u6362\u8BFE\u5802\u517C\u5BB9\u6863\uFF08\u9002\u5408\u8001\u6838\u663E/\u4F4E\u5185\u5B58\uFF09",e.classList.contains("controls")&&(t.className="glass"),D&&(t.style.background="#e3bc7a",t.style.color="#332316",t.style.fontWeight="700"),t.onclick=()=>{const n=D?"ultra":"classroom";try{localStorage.setItem("wj_tier",n)}catch{}try{const a=new URL(location.href);a.searchParams.set("tier",n),location.href=a.href}catch{location.reload()}};const o=document.getElementById("helpBtn");o&&o.parentElement===e?e.insertBefore(t,o):e.append(t)}catch{}}try{document.readyState==="loading"?document.addEventListener("DOMContentLoaded",_o):_o()}catch{}const ao={};for(const[e,t]of Object.entries(WJ_KEYS.maps)){if(!window.WJ_FILES[t])throw Error("\u7F3A\u5C11\u6750\u8D28 "+e);ao[e]="data:image/webp;base64,"+window.WJ_FILES[t]}async function Ho(e){const t=WJ_KEYS.glb[e]||WJ_KEYS.packs[e];window.WJ_FILES[t]||await new Promise((a,r)=>{const i=document.createElement("script");i.src="../pool/"+t+".js",i.onload=()=>{i.remove(),a()},i.onerror=()=>{i.remove(),r(new Error("\u7F3A\u5C11\u6784\u4EF6 "+e))},document.head.append(i)});const o=window.WJ_FILES[t];if(!o)throw Error("\u65E0\u6CD5\u8BFB\u53D6\u6784\u4EF6 "+e);const n=Uint8Array.fromBase64?Uint8Array.fromBase64(o):(()=>{let a=atob(o),r=new Uint8Array(a.length);for(let i=0;i<a.length;i++)r[i]=a.charCodeAt(i);return r})();return delete window.WJ_FILES[t],n}const m=e=>document.getElementById(e),Vt=Math.PI,W=2*Vt,S=Math.cos,g=Math.sin,Ze=(e,t=0,o=1)=>Math.min(o,Math.max(t,e)),Q=(e,t,o)=>e+(t-e)*o,F=(...e)=>new d.Vector3(...e);let Mt=1886;const A=()=>(Mt=Math.imul(1664525,Mt)+1013904223>>>0)/4294967296,v=(e,t)=>Q(e,t,A()),kt=e=>e[Math.floor(A()*e.length)],ee=new d.Scene,b=new d.PerspectiveCamera(52,1,.048,360),k=new d.WebGLRenderer({antialias:!1,preserveDrawingBuffer:!1,alpha:!1,powerPreference:"high-performance"});D&&qn(k);k.setClearColor(14276300);k.shadowMap.enabled=!0;k.shadowMap.type=d.PCFSoftShadowMap;k.shadowMap.autoUpdate=!1;k.toneMapping=d.ACESFilmicToneMapping;k.toneMappingExposure=1.04;m("stage").append(k.domElement);const y=new In(b,k.domElement);y.enableDamping=!0;y.dampingFactor=.135;y.autoRotate=!1;y.maxDistance=86;y.minDistance=.38;y.maxPolarAngle=Vt*.86;y.rotateSpeed=.58;y.screenSpacePanning=!1;y.zoomToCursor=!0;let po=1;let io=!0;function $(e=!1){po=1,e&&(io=!0)}y.addEventListener("change",()=>$());const De=new d.Group,Xt=new d.Group;ee.add(De,Xt);Xt.visible=!1;const O=new d.DirectionalLight,vt=new d.HemisphereLight,Ct=new d.DirectionalLight;ee.add(O,O.target,vt,Ct);O.castShadow=!0;const je=O.shadow.camera;je.near=1;je.far=148;O.shadow.mapSize.setScalar(Math.min(D?2048:4096,k.capabilities.maxTextureSize));O.shadow.normalBias=.016;O.shadow.bias=-14e-5;O.shadow.radius=2;Ct.position.set(4,6,-8);const Zo=[],Ut=[],tt=new d.ShaderMaterial({side:d.BackSide,depthWrite:!1,uniforms:{top:{value:new d.Color},horizon:{value:new d.Color},sun:{value:F()},mist:{value:new d.Color}},vertexShader:"varying vec3 ray;void main(){ray=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",fragmentShader:`varying vec3 ray;uniform vec3 top,horizon,sun,mist;
+<script src="../pool/91f6242c5446d0f72eb751cc.js"></script><script>(()=>{const{T:d,OrbitControls:In,GLTFLoader:Uo,MeshoptDecoder:Oo,RoundedBoxGeometry:No,mergeGeometries:hr}=window.WJ_THREE,ro=(()=>{try{const e=new URLSearchParams(location.search).get("tier");if(e==="classroom"||e==="ultra"){try{localStorage.setItem("wj_tier",e)}catch{}return e}}catch{}return"classroom"})(),D=ro==="classroom";try{window.WJ_TIER=ro,window.WJ_CLASSROOM=D,document.documentElement.dataset.tier=ro}catch{}function qn(e){if(!(!D||!e||e.__wjAdapt||typeof requestAnimationFrame!="function")){e.__wjAdapt=1;try{let u=function(f){try{if(document.hidden)r=0,i=l=0;else{const p=e.info.render.frame;if(p!==a){if(a>=0&&r>0&&f-r>0&&f-r<420){const h=f-r;h>46?(i++,l=0):h<24?(l++,i=Math.max(0,i-1)):(i=Math.max(0,i-1),l=Math.max(0,l-1)),i>=10&&n>.66&&f-c>1600?(n=Math.max(.65,+(n-.12).toFixed(2)),s(),i=0,l=0):l>=150&&n<.999&&f-c>3e3&&(n=Math.min(1,+(n+.06).toFixed(2)),s(),l=0)}a=p,r=f}else r=0,i=l=0}}catch{}requestAnimationFrame(u)};var t=u;let o=Math.min(1,window.devicePixelRatio||1),n=1,a=-1,r=0,i=0,l=0,c=performance.now();const s=()=>{try{e.setPixelRatio(o*n),e.domElement.dataset.wjScale=n.toFixed(2);const f=window.yard||window.p3||window.p4||window.p5||window.p6||window.p7;f&&f.renderer===e&&(f.renderNow||f.render)()}catch{}c=performance.now()};addEventListener("resize",()=>{o=Math.min(1,window.devicePixelRatio||1),n=1,e.domElement.dataset.wjScale="1.00",i=l=r=0,c=performance.now()}),requestAnimationFrame(u)}catch{}}}function Ao(e,t=1024){if(!D||!e||!e.image||e.userData.__wjCap)return e;const o=e.image,n=o.width||0,a=o.height||0;if(Math.max(n,a)<=t)return e;try{const r=t/Math.max(n,a),i=document.createElement("canvas");i.width=Math.max(1,Math.round(n*r)),i.height=Math.max(1,Math.round(a*r)),i.getContext("2d").drawImage(o,0,0,i.width,i.height),e.image=i,e.userData.__wjCap=1,e.needsUpdate=!0}catch{}return e}function Yo(e){if(!D||!e)return e;const t=new Map,o=n=>{if(!n||!n.isMeshStandardMaterial)return n;if(t.has(n))return t.get(n);const a={color:n.color.clone(),map:Ao(n.map),emissive:n.emissive.clone(),emissiveMap:Ao(n.emissiveMap),emissiveIntensity:n.emissiveIntensity,transparent:n.transparent,opacity:n.opacity,alphaTest:n.alphaTest,side:n.side,vertexColors:n.vertexColors,depthWrite:n.depthWrite,depthTest:n.depthTest,flatShading:n.flatShading},r=new d.MeshLambertMaterial(a);return a.emissiveMap&&(r.emissiveMap=a.emissiveMap),t.set(n,r),r};return e.traverse(n=>{!n.isMesh||!n.material||(n.material=Array.isArray(n.material)?n.material.map(o):o(n.material))}),e}function _o(){try{const e=document.querySelector(".actions")||document.querySelector(".controls")||document.querySelector("header");if(!e||document.getElementById("wjTier"))return;const t=document.createElement("button");t.id="wjTier",t.type="button",t.textContent=D?"\u8BFE\u5802\u6863":"\u6700\u9AD8\u753B\u8D28",t.title=D?"\u5F53\u524D\uFF1A\u8BFE\u5802\u517C\u5BB9\u6863\uFF08\u8F7B\u6750\u8D28\u3001\u4F4E\u663E\u5B58\u3001\u52A8\u6001\u5206\u8FA8\u7387\uFF09\uFF1B\u70B9\u51FB\u5207\u56DE\u6700\u9AD8\u753B\u8D28":"\u5F53\u524D\uFF1A\u6700\u9AD8\u753B\u8D28\uFF1B\u70B9\u51FB\u5207\u6362\u8BFE\u5802\u517C\u5BB9\u6863\uFF08\u9002\u5408\u8001\u6838\u663E/\u4F4E\u5185\u5B58\uFF09",e.classList.contains("controls")&&(t.className="glass"),D&&(t.style.background="#e3bc7a",t.style.color="#332316",t.style.fontWeight="700"),t.onclick=()=>{const n=D?"ultra":"classroom";try{localStorage.setItem("wj_tier",n)}catch{}try{const a=new URL(location.href);a.searchParams.set("tier",n),location.href=a.href}catch{location.reload()}};const o=document.getElementById("helpBtn");o&&o.parentElement===e?e.insertBefore(t,o):e.append(t)}catch{}}try{document.readyState==="loading"?document.addEventListener("DOMContentLoaded",_o):_o()}catch{}const ao={};for(const[e,t]of Object.entries(WJ_KEYS.maps)){if(!window.WJ_FILES[t])throw Error("\u7F3A\u5C11\u6750\u8D28 "+e);ao[e]="data:image/webp;base64,"+window.WJ_FILES[t]}async function Ho(e){const t=WJ_KEYS.glb[e]||WJ_KEYS.packs[e];window.WJ_FILES[t]||await new Promise((a,r)=>{const i=document.createElement("script");i.src="../pool/"+t+".js",i.onload=()=>{i.remove(),a()},i.onerror=()=>{i.remove(),r(new Error("\u7F3A\u5C11\u6784\u4EF6 "+e))},document.head.append(i)});const o=window.WJ_FILES[t];if(!o)throw Error("\u65E0\u6CD5\u8BFB\u53D6\u6784\u4EF6 "+e);const n=Uint8Array.fromBase64?Uint8Array.fromBase64(o):(()=>{let a=atob(o),r=new Uint8Array(a.length);for(let i=0;i<a.length;i++)r[i]=a.charCodeAt(i);return r})();return delete window.WJ_FILES[t],n}const m=e=>document.getElementById(e),Vt=Math.PI,W=2*Vt,S=Math.cos,g=Math.sin,Ze=(e,t=0,o=1)=>Math.min(o,Math.max(t,e)),Q=(e,t,o)=>e+(t-e)*o,F=(...e)=>new d.Vector3(...e);let Mt=1886;const A=()=>(Mt=Math.imul(1664525,Mt)+1013904223>>>0)/4294967296,v=(e,t)=>Q(e,t,A()),kt=e=>e[Math.floor(A()*e.length)],ee=new d.Scene,b=new d.PerspectiveCamera(52,1,.048,360),k=new d.WebGLRenderer({antialias:!1,preserveDrawingBuffer:!1,alpha:!1,powerPreference:"high-performance"});D&&qn(k);k.setClearColor(14276300);k.shadowMap.enabled=!0;k.shadowMap.type=d.PCFSoftShadowMap;k.shadowMap.autoUpdate=!1;k.toneMapping=d.ACESFilmicToneMapping;k.toneMappingExposure=1.04;m("stage").append(k.domElement);const y=new In(b,k.domElement);y.enableDamping=!0;y.dampingFactor=.135;y.autoRotate=!1;y.maxDistance=86;y.minDistance=.38;y.maxPolarAngle=Vt*.86;y.rotateSpeed=.58;y.screenSpacePanning=!1;y.zoomToCursor=!0;let po=1;let io=!0;function $(e=!1){po=1,e&&(io=!0)}y.addEventListener("change",()=>$());const De=new d.Group,Xt=new d.Group;ee.add(De,Xt);Xt.visible=!1;const O=new d.DirectionalLight,vt=new d.HemisphereLight,Ct=new d.DirectionalLight;ee.add(O,O.target,vt,Ct);O.castShadow=!0;const je=O.shadow.camera;je.near=1;je.far=148;O.shadow.mapSize.setScalar(Math.min(D?2048:4096,k.capabilities.maxTextureSize));O.shadow.normalBias=.016;O.shadow.bias=-14e-5;O.shadow.radius=2;Ct.position.set(4,6,-8);const Zo=[],Ut=[],tt=new d.ShaderMaterial({side:d.BackSide,depthWrite:!1,uniforms:{top:{value:new d.Color},horizon:{value:new d.Color},sun:{value:F()},mist:{value:new d.Color}},vertexShader:"varying vec3 ray;void main(){ray=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}",fragmentShader:`varying vec3 ray;uniform vec3 top,horizon,sun,mist;
 float hash(vec2 p){vec3 q=fract(p.xyx*vec3(.1031,.103,.0973));q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
 float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+vec2(1)),f.x),f.y);}
 void main(){vec3 v=normalize(ray);float h=max(0.,v.y),s=max(0.,dot(v,sun));vec3 c=mix(horizon,top,pow(h,.55));
@@ -326,7 +326,60 @@ void main(){vec3 v=normalize(ray);float h=max(0.,v.y),s=max(0.,dot(v,sun));vec3 
  header .actions{max-width:100%;flex-wrap:wrap}
  header .actions #wjSound{width:30px;padding-inline:4px}
 }
-@media(max-width:360px){header .controls #wjTier{font-size:11px;padding-inline:4px} header .controls #hours button{font-size:12px;padding-inline:4px}}</style><script>// Shared offline mixer. Keep the original scene renderer and its tick independent.
+@media(max-width:360px){header .controls #wjTier{font-size:11px;padding-inline:4px} header .controls #hours button{font-size:12px;padding-inline:4px}}
+#wjSoundHint{position:fixed;left:50%;bottom:max(18px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:1450;max-width:calc(100vw - 32px);padding:9px 16px;border:1px solid #f6e3bd55;border-radius:999px;background:#1b1b17ed;color:#ffefd2;font:13px/1.5 "Microsoft YaHei",sans-serif;box-shadow:0 8px 28px #0006;pointer-events:none;text-align:center;box-sizing:border-box}
+#wjSoundHint[hidden]{display:none!important}
+@media(max-width:640px){#wjSoundHint{bottom:max(14px,env(safe-area-inset-bottom));font-size:12px;padding:8px 12px}}html.wj-gate-open,html.wj-gate-open body{overflow:hidden!important}
+#wjTierGate{position:fixed;inset:0;z-index:4000;display:flex;align-items:center;justify-content:center;padding:20px;overflow:auto;background:rgba(10,18,15,.95);color:#fffbef;font:15px/1.6 "Microsoft YaHei",sans-serif;text-align:left}
+#wjTierGate *{box-sizing:border-box}
+#wjTierGate .wj-gate-box{width:min(760px,100%);background:#1b2e28;border:1px solid #e9c58e66;border-radius:14px;padding:clamp(20px,3.5vw,40px);box-shadow:0 24px 90px #000a}
+#wjTierGate .wj-gate-kicker{color:#efca91;letter-spacing:.15em;font:13px/1.6 "Songti SC","SimSun",serif;margin:0 0 6px}
+#wjTierGate h2{font:600 clamp(24px,3.2vw,38px)/1.3 "Songti SC","SimSun",serif;letter-spacing:.04em;margin:0 0 8px;color:#fffbef;text-shadow:none}
+#wjTierGate .wj-gate-sub{margin:0 0 22px;color:#d7e2d5;font-size:14px}
+#wjTierGate .wj-gate-options{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+#wjTierGate .wj-tier-btn{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:6px;width:100%;min-width:0;max-width:100%;height:auto;text-align:left;white-space:normal;border:1px solid #ffffff30;border-radius:10px;background:#ffffff0b;color:#fffbef;padding:18px 18px 16px;cursor:pointer;font:inherit;line-height:1.6;letter-spacing:normal;text-transform:none;text-shadow:none;box-shadow:none;transition:background .15s,border-color .15s,transform .15s}
+#wjTierGate .wj-tier-btn strong{display:block;font:700 20px/1.35 "Songti SC","SimSun",serif;letter-spacing:.04em;color:inherit;white-space:normal}
+#wjTierGate .wj-tier-btn span{display:block;width:100%;font-size:13px;line-height:1.65;opacity:.9;white-space:normal;overflow-wrap:anywhere}
+#wjTierGate .wj-tier-btn em{display:block;font-style:normal;font-size:12px;letter-spacing:.08em;opacity:.78;margin-top:2px}
+#wjTierGate .wj-tier-btn.is-classroom{border-color:#e9c58e88;background:#e9c58e14}
+#wjTierGate .wj-tier-btn:hover,#wjTierGate .wj-tier-btn:focus-visible{background:#f3d39f;border-color:#f3d39f;color:#1d2c26;outline:none;transform:translateY(-1px)}
+#wjTierGate .wj-gate-note{margin:16px 0 0;color:#aebcb4;font-size:12px}
+@media(max-width:640px){#wjTierGate{padding:14px;align-items:flex-start}#wjTierGate .wj-gate-box{margin:auto 0;padding:20px}#wjTierGate .wj-gate-options{grid-template-columns:minmax(0,1fr)}#wjTierGate .wj-tier-btn{padding:14px}}
+</style><script>// 进站前强制选画质：没有显式 ?tier= 参数时，场景先按安全的课堂档准备，
+// 并显示不可跳过的选择层；只有用户明确点击“最高画质”才重新加载最高画质。
+;(()=>{
+ 'use strict'
+ let q=null
+ try{q=new URLSearchParams(location.search).get('tier')}catch(e){}
+ if(q==='classroom'||q==='ultra')return
+ const show=()=>{
+  if(document.getElementById('wjTierGate'))return
+  const el=document.createElement('div')
+  el.id='wjTierGate';el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');el.setAttribute('aria-labelledby','wjGateTitle');el.setAttribute('aria-describedby','wjGateSub')
+  el.innerHTML='<div class="wj-gate-box"><p class="wj-gate-kicker">万家灯火 · 37 站民居</p><h2 id="wjGateTitle">先选画质，再进入</h2><p class="wj-gate-sub" id="wjGateSub">不自动检测，也不默认跳到最高画质。请按当前使用的电脑选择；进入后仍可在右上角随时切换。</p><div class="wj-gate-options"><button type="button" class="wj-tier-btn is-classroom" data-wj-tier="classroom"><strong>课堂档（推荐）</strong><span>轻材质、低显存、动态分辨率；适合教室电脑、核显、笔记本与手机。</span><em>更稳妥，进入更轻快</em></button><button type="button" class="wj-tier-btn" data-wj-tier="ultra"><strong>最高画质</strong><span>完整几何、PBR、POM、阴影与倒影；适合独立显卡或高性能电脑。</span><em>老电脑或核显可能明显卡顿</em></button></div><p class="wj-gate-note">进入后可在声音面板中调整环境声与背景音乐；环境声默认自动开启。</p></div>'
+  document.body.append(el)
+  document.documentElement.classList.add('wj-gate-open')
+  const buttons=[...el.querySelectorAll('[data-wj-tier]')]
+  try{buttons[0].focus({preventScroll:true})}catch(e){}
+  el.addEventListener('keydown',e=>{
+   if(e.key==='Tab'){e.preventDefault();const i=buttons.indexOf(document.activeElement);buttons[(i+(e.shiftKey?-1:1)+buttons.length)%buttons.length].focus()}
+  })
+  el.addEventListener('click',e=>{
+   const b=e.target.closest&&e.target.closest('[data-wj-tier]');if(!b)return
+   const pick=b.getAttribute('data-wj-tier')
+   if(pick==='ultra'){
+    try{const u=new URL(location.href);u.searchParams.set('tier','ultra');location.href=u.href}catch(err){try{location.href=location.pathname+'?tier=ultra'}catch(e2){}}
+    return
+   }
+   document.documentElement.classList.remove('wj-gate-open')
+   el.remove()
+   try{window.WJ_TIER='classroom';window.WJ_CLASSROOM=true;document.documentElement.dataset.tier='classroom'}catch(e){}
+   try{document.dispatchEvent(new CustomEvent('wj-tier-gate-chosen',{detail:{tier:'classroom'}}))}catch(e){}
+  })
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',show);else show()
+})()
+</script><script>// Shared offline mixer. Keep the original scene renderer and its tick independent.
 ;(()=>{
  'use strict'
  const st={"id":"C09","num":"31","views":[{"name":"泥院","space":"outdoor"},{"name":"正面","space":"outdoor"},{"name":"门边","space":"outdoor"},{"name":"转角","space":"outdoor"},{"name":"俯看","space":"outdoor"},{"name":"仰望","space":"indoor"},{"name":"斜撑","space":"indoor"},{"name":"小窗","space":"indoor"},{"name":"铺席","space":"indoor"},{"name":"回望","space":"indoor"}],"level":1.3816,"times":["晴昼","夕照","灯夜"],"transition":{"station":2.2,"time":3.0,"space":1.8},"layers":[{"asset":"amb_wind_light","space":"outdoor","gain":0.45,"time":{"day":1.0,"dusk":0.95,"night":0.7},"indoor":{"gain":0.1,"lowpass":400},"outdoor":{"gain":1.0,"lowpass":0},"necessary":"必要","why":"半干旱区的气流","enabled":true},{"asset":"amb_leaves","space":"outdoor","gain":0.1872,"time":{"day":1.0,"dusk":0.9,"night":0.5},"indoor":{"gain":0.1,"lowpass":500},"outdoor":{"gain":1.0,"lowpass":6200},"necessary":"必要","why":"村树","enabled":true},{"asset":"amb_insects_night","space":"outdoor","gain":0.1092,"time":{"day":0.0,"dusk":0.2,"night":1.0},"indoor":{"gain":0.06,"lowpass":600},"outdoor":{"gain":1.0,"lowpass":5500},"necessary":"可选","why":"画面无虫","enabled":false},{"asset":"amb_room","space":"indoor","gain":0.45,"time":{"day":1.0,"dusk":1.0,"night":1.0},"indoor":{"gain":1.0,"lowpass":0},"outdoor":{"gain":0.0,"lowpass":0},"necessary":"必要","why":"泥屋内部","enabled":true}],"bgm":{"day":"bgm_earthen","dusk":"bgm_earthen","night":"bgm_night","gain":0.195,"why":"土石气质"}}
@@ -340,16 +393,33 @@ void main(){vec3 v=normalize(ray);float h=max(0.,v.y),s=max(0.,dot(v,sun));vec3 
   button.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-4v14l-5-4H3z"/><path id="mixIcon"/></svg>'
   if(tier)tier.after(button);else host.append(button)
   panel.id='wjMix';panel.setAttribute('role','region');panel.hidden=true;panel.setAttribute('aria-label','声音设置')
-  const track=(key,label,val)=>'<div class="mixtrack"><label><input type="checkbox" id="mix'+key+'">'+label+'</label><input type="range" aria-label="'+label+'音量" min="0" max="100" value="'+val+'" id="vol'+key+'"><output id="out'+key+'">'+val+'%</output></div>'
+  const track=(key,label,val)=>'<div class="mixtrack"><label><input type="checkbox" id="mix'+key+'"'+(key==='Env'?' checked':'')+'>'+label+'</label><input type="range" aria-label="'+label+'音量" min="0" max="100" value="'+val+'" id="vol'+key+'"><output id="out'+key+'">'+val+'%</output></div>'
   panel.innerHTML='<div class="mixrow"><strong>场景声音</strong><button id="mixClose" aria-label="关闭设置">×</button></div>'+track('Env','环境声',70)+track('Bgm','背景音乐',45)+'<div class="mixrow"><select aria-label="听音位置" id="mixSpace"><option value="auto">跟随机位</option><option value="indoor">固定室内</option><option value="outdoor">固定室外</option></select><button id="mixStop">全部静音</button></div><span id="mixState" role="status"></span>'
   document.body.append(panel)
   const env=$('mixEnv'),bgm=$('mixBgm'),space=$('mixSpace'),status=$('mixState')
   const voices=new Map(),pending=new Map(),failed=new Set()
-  let ctx=null,bus=null,clock=0,signature='',lastSpace='',lastHour='',desired=new Map(),serial=Promise.resolve()
+  let ctx=null,bus=null,clock=0,signature='',lastSpace='',lastHour='',desired=new Map(),serial=Promise.resolve(),hintEl=null,autoTimer=0
   const active=()=>env.checked||bgm.checked
   function icon(){
-   button.dataset.on=active()?'1':'0';button.title=active()?'声音已开启 · 调整音量或静音':'声音设置 · 当前静音'
-   $('mixIcon').setAttribute('d',active()?'M16 9q3 3 0 6M19 6q6 6 0 12':'M16 10l5 5m0-5-5 5')
+   const on=active(),live=!!ctx&&ctx.state==='running'
+   button.dataset.on=on?'1':'0';button.dataset.audio=ctx?(ctx.state||''):'off'
+   button.title=on?(live?'声音已开启 · 调整音量或静音':'环境声已开启 · 点击页面任意处开始播放'):'声音设置 · 当前静音'
+   $('mixIcon').setAttribute('d',on?'M16 9q3 3 0 6M19 6q6 6 0 12':'M16 10l5 5m0-5-5 5')
+  }
+  function showHint(show){
+   if(show){
+    if(!hintEl){hintEl=document.createElement('div');hintEl.id='wjSoundHint';hintEl.setAttribute('role','status');hintEl.textContent='环境声已开启 · 点击页面任意处开始播放';document.body.append(hintEl)}
+    hintEl.hidden=false
+   }else if(hintEl)hintEl.hidden=true
+  }
+  function markRunning(){showHint(false);icon();if(ctx)failed.clear();sync(true)}
+  function resumeAudio(){
+   if(!ctx||!active())return null
+   const current=ctx
+   let p=null
+   try{p=current.resume()}catch(e){}
+   if(p&&p.then)p.then(()=>{if(current===ctx&&ctx&&ctx.state==='running')markRunning()}).catch(()=>{})
+   return p
   }
   function position(){panel.style.setProperty('--mixY',Math.max(10,Math.min(innerHeight-235,button.getBoundingClientRect().bottom+10))+'px')}
   function hide(){panel.hidden=true;button.setAttribute('aria-expanded','false')}
@@ -442,7 +512,8 @@ void main(){vec3 v=normalize(ray);float h=max(0.,v.y),s=max(0.,dot(v,sun));vec3 
    lastHour=hour;lastSpace=where
    const bg=st.bgm[hour],mix=new Map()
    const spaceText=where==='indoor'?'室内':'室外'
-   status.textContent=(st.times[['day','dusk','night'].indexOf(hour)]||'')+' · '+spaceText+' · '+(!active()?'静音':failed.size?'部分素材未载入':bgm.checked&&!bg?'此时段无配乐':'随场景播放')
+   const mode=!active()?'静音':!ctx||ctx.state!=='running'?'等待点击页面开启':failed.size?'部分素材未载入':bgm.checked&&!bg?'此时段无配乐':'随场景播放'
+   status.textContent=(st.times[['day','dusk','night'].indexOf(hour)]||'')+' · '+spaceText+' · '+mode
    panel.dataset.space=where;panel.dataset.hour=hour
    if(!ctx)return
    const gain=st.level*(y?.state?.lab ? .52 : 1)
@@ -464,7 +535,7 @@ void main(){vec3 v=normalize(ray);float h=max(0.,v.y),s=max(0.,dot(v,sun));vec3 
    }
   }
   function stop(immediate=false){
-   env.checked=bgm.checked=false;clearInterval(clock);desired.clear();failed.clear()
+   env.checked=bgm.checked=false;clearInterval(clock);desired.clear();failed.clear();clearTimeout(autoTimer);showHint(false)
    if(ctx){
     const ac=ctx
     for(const v of voices.values())release(v,.11)
@@ -474,7 +545,7 @@ void main(){vec3 v=normalize(ray);float h=max(0.,v.y),s=max(0.,dot(v,sun));vec3 
    }
    icon();sync(true)
   }
-  function change(){
+  function change(auto=false){
    if(!active())return stop()
    if(!ctx)try{
     const AC=window.AudioContext||window.webkitAudioContext
@@ -483,15 +554,26 @@ void main(){vec3 v=normalize(ray);float h=max(0.,v.y),s=max(0.,dot(v,sun));vec3 
     clock=setInterval(()=>sync(),180)
    }catch{stop();status.textContent='设备暂不支持音频播放。';return}
    const current=ctx
-   ctx.resume().catch(()=>{if(current===ctx){stop();status.textContent='未能启动，请重试。'}})
+   let p=null
+   try{p=current.resume()}catch(e){}
+   if(p&&p.then)p.then(()=>{if(current===ctx&&ctx&&ctx.state==='running')markRunning()}).catch(()=>{if(current===ctx&&!auto){stop();status.textContent='未能启动，请重试。'}})
    failed.clear();icon();sync(true)
+   clearTimeout(autoTimer);autoTimer=setTimeout(()=>{if(current===ctx&&ctx&&ctx.state!=='running'){showHint(true);icon();sync(true)}},auto?420:80)
   }
-  env.onchange=bgm.onchange=change;space.onchange=()=>sync(true)
+  env.onchange=()=>change(false);bgm.onchange=()=>change(false);space.onchange=()=>sync(true)
   for(const key of ['Env','Bgm'])$('vol'+key).oninput=e=>{$('out'+key).textContent=e.target.value+'%';sync(true)}
   $('mixStop').onclick=()=>stop()
   window.addEventListener('pagehide',()=>{hide();stop(true)})
-  document.addEventListener('visibilitychange',()=>{if(ctx)(document.hidden?ctx.suspend():ctx.resume()).catch(()=>{})})
+  document.addEventListener('visibilitychange',()=>{if(!ctx)return;if(document.hidden){ctx.suspend().catch(()=>{})}else{const current=ctx;resumeAudio();setTimeout(()=>{if(current===ctx&&ctx&&ctx.state!=='running'&&active())showHint(true)},350)}})
+  function unlock(){
+   if(!active())return
+   if(!ctx){change(true);return}
+   if(ctx.state==='running'){showHint(false);return}
+   resumeAudio()
+  }
+  ['pointerdown','touchstart','keydown'].forEach(ev=>window.addEventListener(ev,unlock,{capture:true,passive:true}))
   icon()
+  if(active())change(true)
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount()
 })()
